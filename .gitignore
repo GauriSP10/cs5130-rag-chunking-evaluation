@@ -1,1 +1,7 @@
 .venv/
+
+# Generated artifacts
+data/index/
+__pycache__/
+*.pyc
+.pytest_cache/
