@@ -1,0 +1,26 @@
+{
+  "fixed": {
+    "num_questions": 3,
+    "hit_rate_at_1": 0.6666666666666666,
+    "hit_rate_at_3": 0.6666666666666666,
+    "hit_rate_at_5": 0.6666666666666666,
+    "mrr_at_5": 0.6666666666666666,
+    "mean_coverage_at_5": 0.9550949913644214
+  },
+  "section": {
+    "num_questions": 3,
+    "hit_rate_at_1": 0,
+    "hit_rate_at_3": 0.6666666666666666,
+    "hit_rate_at_5": 1,
+    "mrr_at_5": 0.4,
+    "mean_coverage_at_5": 1.0
+  },
+  "semantic": {
+    "num_questions": 3,
+    "hit_rate_at_1": 0.3333333333333333,
+    "hit_rate_at_3": 0.3333333333333333,
+    "hit_rate_at_5": 0.3333333333333333,
+    "mrr_at_5": 0.3333333333333333,
+    "mean_coverage_at_5": 0.3333333333333333
+  }
+}
