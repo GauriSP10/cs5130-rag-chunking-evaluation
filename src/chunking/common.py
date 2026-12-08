@@ -20,13 +20,16 @@ PROCESSED_DIR = Path("data/processed")
 CHUNKS_DIR = Path("data/chunks")
 
 # Size limits shared by the section-aware and semantic chunkers.
-MAX_TOKENS = 512   # BGE's input limit; longer chunks would be truncated when embedded
+MAX_TOKENS = 512   # BGE's input limit, INCLUDING the special tokens it adds
 MIN_TOKENS = 64    # smaller chunks are merged into a neighbour
 
 # Only h1-h3 count as section boundaries; h4 and deeper are treated as body text.
 HEADING_LEVELS = {"h1": 1, "h2": 2, "h3": 3}
 
 tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
+
+# Room left for chunk text once [CLS] and [SEP] are added (512 - 2 = 510).
+MAX_CONTENT_TOKENS = MAX_TOKENS - tokenizer.num_special_tokens_to_add()
 
 
 def load_document(path):
@@ -99,7 +102,7 @@ def run_length_in_tokens(spans, blocks):
     return end_token - start_token
 
 
-def split_oversized_blocks(blocks, text, spans, max_tokens=MAX_TOKENS):
+def split_oversized_blocks(blocks, text, spans, max_tokens=MAX_CONTENT_TOKENS):
     """Cut any block longer than the token limit into smaller pieces.
 
     This only triggers for a few very long code examples. Without it the
@@ -122,7 +125,7 @@ def split_oversized_blocks(blocks, text, spans, max_tokens=MAX_TOKENS):
     return result
 
 
-def merge_small_groups(groups, spans, min_tokens=MIN_TOKENS, max_tokens=MAX_TOKENS):
+def merge_small_groups(groups, spans, min_tokens=MIN_TOKENS, max_tokens=MAX_CONTENT_TOKENS):
     """Fold groups smaller than `min_tokens` into the group before them.
 
     Tiny chunks (a lone "Tip" or "Recap") retrieve poorly, so they are merged
@@ -142,11 +145,21 @@ def merge_small_groups(groups, spans, min_tokens=MIN_TOKENS, max_tokens=MAX_TOKE
 
 def build_chunks(text, spans, groups, source):
     """Turn groups of blocks into numbered chunk records (extra group keys become fields)."""
-    return [
+    chunks = [
         make_chunk(text, spans, g["blocks"], source, i,
                    **{k: v for k, v in g.items() if k != "blocks"})
         for i, g in enumerate(groups)
     ]
+    for chunk in chunks:
+        validate_length(chunk)
+    return chunks
+
+
+def validate_length(chunk):
+    """Fail loudly if a chunk, tokenized as the model will see it, is over the limit."""
+    length = len(tokenizer(chunk["text"])["input_ids"])  # includes special tokens
+    if length > MAX_TOKENS:
+        raise ValueError(f"{chunk['chunk_id']} has {length} tokens, limit is {MAX_TOKENS}")
 
 
 def write_jsonl(chunks, path):

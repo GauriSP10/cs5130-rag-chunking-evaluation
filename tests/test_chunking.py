@@ -8,7 +8,9 @@ from pathlib import Path
 
 import pytest
 
-from src.chunking.common import MAX_TOKENS, MIN_TOKENS, PROCESSED_DIR, load_document, token_offsets
+from src.chunking.common import (
+    MAX_TOKENS, MIN_TOKENS, PROCESSED_DIR, load_document, token_offsets, tokenizer,
+)
 from src.chunking.fixed import extract_text_from_html
 
 CHUNK_FILES = ["fixed_chunks.jsonl", "section_chunks.jsonl", "semantic_chunks.jsonl"]
@@ -60,10 +62,16 @@ def test_chunks_cover_whole_document_without_overlap(name):
 
 @pytest.mark.parametrize("name", ["section_chunks.jsonl", "semantic_chunks.jsonl"])
 def test_chunks_respect_token_limits(name):
-    """No chunk exceeds BGE's 512-token limit, and tiny chunks are rare after merging."""
+    """Tiny chunks are rare after merging."""
     sizes = [c["end_token"] - c["start_token"] for c in load(name)]
-    assert max(sizes) <= MAX_TOKENS
     assert sum(s < MIN_TOKENS for s in sizes) <= 0.1 * len(sizes)
+
+
+@pytest.mark.parametrize("name", CHUNK_FILES)
+def test_chunks_fit_model_input_with_special_tokens(name):
+    """Each chunk, plus the special tokens the model adds, fits in 512 tokens."""
+    for chunk in load(name):
+        assert len(tokenizer(chunk["text"])["input_ids"]) <= MAX_TOKENS, chunk["chunk_id"]
 
 
 def test_token_offsets_agree_with_tokenizer():

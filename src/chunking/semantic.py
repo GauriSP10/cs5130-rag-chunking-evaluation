@@ -8,7 +8,7 @@ Method:
      percentile of that page's own similarities. A lower percentile means
      fewer, larger chunks.
   Headings are NOT used as boundaries here, so this strategy differs from the
-  section-aware one. Chunks are kept between MIN_TOKENS and MAX_TOKENS.
+  section-aware one. Chunks are kept between MIN_TOKENS and MAX_CONTENT_TOKENS.
 
 Usage (from the project root):
   python -m src.chunking.semantic                    # default percentile
@@ -19,7 +19,7 @@ import argparse
 import numpy as np
 
 from src.chunking.common import (
-    CHUNKS_DIR, MAX_TOKENS, MIN_TOKENS, PROCESSED_DIR, build_chunks, load_document,
+    CHUNKS_DIR, MAX_CONTENT_TOKENS, MIN_TOKENS, PROCESSED_DIR, build_chunks, load_document,
     merge_small_groups, print_stats, run_length_in_tokens, split_into_blocks,
     split_oversized_blocks, token_offsets, write_jsonl,
 )
@@ -29,7 +29,7 @@ PERCENTILE = 25    # boundary where similarity is in the lowest 25% for the page
 
 
 def chunk_semantically(text, blocks, spans, source, percentile=PERCENTILE,
-                       min_tokens=MIN_TOKENS, max_tokens=MAX_TOKENS):
+                       min_tokens=MIN_TOKENS, max_tokens=MAX_CONTENT_TOKENS):
     """Group neighbouring blocks by embedding similarity and return chunk records.
 
     A cut is made at a similarity dip only once the chunk has `min_tokens`, and

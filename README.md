@@ -31,7 +31,8 @@ section-aware chunks also have `section_path`.
 | Section-aware (heading boundaries) | `src/chunking/section.py` | `data/chunks/section_chunks.jsonl` |
 | Semantic (embedding-similarity boundaries) | `src/chunking/semantic.py` | `data/chunks/semantic_chunks.jsonl` |
 
-Section-aware and semantic chunks are kept between 64 and 512 tokens.
+Section-aware and semantic chunks hold at most 510 content tokens (512 with the
+model's two special tokens) and chunks under 64 tokens are merged where possible.
 Indexing embeds every strategy with the same model and stores the vectors in
 `data/index/`; retrieval is exact cosine search over those vectors (top-5).
 
