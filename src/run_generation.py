@@ -1,4 +1,5 @@
 
+import argparse
 import json
 import time
 from pathlib import Path
@@ -6,24 +7,24 @@ from pathlib import Path
 from src.generation import generate_answer, MODEL_NAME
 
 
-RETRIEVAL_PATH = Path(
-    "data/results/pilot_retrieval_results.json"
-)
-
-QUESTIONS_PATH = Path(
-    "data/evaluation_questions.jsonl"
-)
-
-OUTPUT_PATH = Path(
-    "data/results/pilot_generation_results.json"
-)
+RESULTS_DIR = Path("data/results")
 
 
-def load_questions():
-    """Load questions indexed by question ID."""
+def load_questions(dataset):
 
-    with QUESTIONS_PATH.open(encoding="utf-8") as f:
+    if dataset == "final":
+        path = Path("data/final_evaluation_questions.jsonl")
+    else:
+        path = Path("data/evaluation_questions.jsonl")
+
+    with path.open(encoding="utf-8") as f:
         questions = [json.loads(line) for line in f]
+
+    if dataset == "final":
+        questions = [
+            q for q in questions
+            if q["generation_subset"]
+        ]
 
     return {
         q["question_id"]: q
@@ -31,23 +32,66 @@ def load_questions():
     }
 
 
-def run_generation():
-    """Generate answers for all retrieval results."""
+def run_generation(dataset, resume=False):
 
-    questions = load_questions()
+    questions = load_questions(dataset)
 
-    with RETRIEVAL_PATH.open(encoding="utf-8") as f:
+    retrieval_path = RESULTS_DIR / (
+        f"{dataset}_retrieval_results.json"
+    )
+
+    output_path = RESULTS_DIR / (
+        f"{dataset}_generation_results.json"
+    )
+
+    with retrieval_path.open(encoding="utf-8") as f:
         retrieval_results = json.load(f)
+
+    selected_records = [
+        record for record in retrieval_results
+        if record["question_id"] in questions
+    ]
 
     results = []
 
-    for record in retrieval_results:
+    if output_path.exists():
+        if not resume:
+            raise FileExistsError(
+                f"{output_path} already exists. "
+                "Use --resume to continue."
+            )
+
+        with output_path.open(encoding="utf-8") as f:
+            results = json.load(f)
+
+    completed = {
+        (r["strategy"], r["question_id"])
+        for r in results
+    }
+
+    print(f"Dataset: {dataset}")
+    print(f"Questions: {len(questions)}")
+    print(f"Total generations: {len(selected_records)}")
+    print(f"Previously completed: {len(completed)}")
+
+    for record in selected_records:
+
+        key = (
+            record["strategy"],
+            record["question_id"]
+        )
+
+        if key in completed:
+            print(f"Skipping completed: {key}")
+            continue
 
         question = questions[record["question_id"]]
 
         print(
-            f"\nGenerating: {record['strategy']} "
-            f"| {record['question_id']}",
+            f"\nGenerating {len(results) + 1}/"
+            f"{len(selected_records)}: "
+            f"{record['strategy']} | "
+            f"{record['question_id']}",
             flush=True
         )
 
@@ -69,26 +113,55 @@ def run_generation():
             "generated_answer": answer,
             "generation_seconds": round(elapsed, 3),
             "answer_correct": None,
-            "answer_grounded": None
+            "answer_grounded": None,
+            "abstained": (
+                answer.strip().lower().rstrip(".")
+                == "insufficient evidence"
+            )
         }
 
         results.append(result)
+        completed.add(key)
 
-        # Save after each generation to preserve progress.
-        OUTPUT_PATH.parent.mkdir(
-            parents=True, exist_ok=True
-        )
+        # Save safely after each completed generation.
+        RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 
-        with OUTPUT_PATH.open("w", encoding="utf-8") as f:
+        temp_path = output_path.with_suffix(".tmp")
+
+        with temp_path.open("w", encoding="utf-8") as f:
             json.dump(results, f, indent=2)
+
+        temp_path.replace(output_path)
 
         print("Generated:", answer)
         print("Gold:", question["gold_answer"])
         print(f"Generation time: {elapsed:.2f}s")
 
     print(f"\nCompleted {len(results)} generations")
-    print(f"Results saved to {OUTPUT_PATH}")
+    print(f"Results saved to {output_path}")
 
 
 if __name__ == "__main__":
-    run_generation()
+
+    parser = argparse.ArgumentParser(
+        description="Evaluate RAG answer generation"
+    )
+
+    parser.add_argument(
+        "--dataset",
+        choices=["pilot", "final"],
+        default="pilot"
+    )
+
+    parser.add_argument(
+        "--resume",
+        action="store_true"
+    )
+
+    args = parser.parse_args()
+
+    run_generation(
+        dataset=args.dataset,
+        resume=args.resume
+    )
+

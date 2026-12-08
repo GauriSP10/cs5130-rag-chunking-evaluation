@@ -1,5 +1,6 @@
 
 import json
+import argparse
 from pathlib import Path
 from statistics import mean
 
@@ -17,12 +18,11 @@ RESULTS_DIR = Path("data/results")
 TOP_K = 5
 
 
-def load_questions():
-    """Load all evaluation questions."""
+def load_questions(path=QUESTIONS_PATH):
+    """Load evaluation questions from the selected dataset."""
 
-    with QUESTIONS_PATH.open(encoding="utf-8") as f:
+    with path.open(encoding="utf-8") as f:
         return [json.loads(line) for line in f]
-
 
 def evaluate_strategy(strategy, questions):
     """Evaluate retrieval for one chunking strategy."""
@@ -81,10 +81,31 @@ def save_results(results, filename):
     print(f"Saved results to {path}")
 
 
+
 if __name__ == "__main__":
 
-    questions = load_questions()
+    parser = argparse.ArgumentParser(
+        description="Evaluate RAG retrieval strategies"
+    )
 
+    parser.add_argument(
+        "--dataset",
+        choices=["pilot", "final"],
+        default="pilot"
+    )
+
+    args = parser.parse_args()
+
+    if args.dataset == "final":
+        questions_path = Path(
+            "data/final_evaluation_questions.jsonl"
+        )
+    else:
+        questions_path = QUESTIONS_PATH
+
+    questions = load_questions(questions_path)
+
+    print(f"Dataset: {args.dataset}")
     print(f"Loaded {len(questions)} evaluation questions")
 
     all_results = []
@@ -106,10 +127,11 @@ if __name__ == "__main__":
 
     save_results(
         all_results,
-        "pilot_retrieval_results.json"
+        f"{args.dataset}_retrieval_results.json"
     )
 
     save_results(
         summaries,
-        "pilot_retrieval_summary.json"
+        f"{args.dataset}_retrieval_summary.json"
     )
+
