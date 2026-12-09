@@ -32,8 +32,8 @@ if LOGO.exists():
 
 with st.sidebar:
     st.markdown("### Evaluating chunking strategies for evidence-grounded question answering")
+    st.markdown("**Team**  \n:small[Gauri Prabhakar & Jackline Munene]")
     st.markdown("**CS 5130**  \nApplied Programming and Data Processing for AI  \nFall 2026")
-    st.markdown("**Team**  \nGauri Prabhakar  \nJackline Munene")
     st.link_button("GitHub repository", REPO_URL, icon=":material/code:", width="stretch")
     st.link_button("FastAPI docs (our corpus)", FASTAPI_URL, icon=":material/menu_book:", width="stretch")
     st.divider()
