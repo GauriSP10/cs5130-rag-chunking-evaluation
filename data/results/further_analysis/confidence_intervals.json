@@ -1,0 +1,188 @@
+{
+  "num_questions": 50,
+  "resamples": 10000,
+  "scores": [
+    {
+      "strategy": "fixed",
+      "metric": "hit_at_1",
+      "mean": 0.56,
+      "low": 0.42,
+      "high": 0.7
+    },
+    {
+      "strategy": "section",
+      "metric": "hit_at_1",
+      "mean": 0.6,
+      "low": 0.46,
+      "high": 0.74
+    },
+    {
+      "strategy": "semantic",
+      "metric": "hit_at_1",
+      "mean": 0.66,
+      "low": 0.52,
+      "high": 0.78
+    },
+    {
+      "strategy": "fixed",
+      "metric": "hit_at_5",
+      "mean": 0.8,
+      "low": 0.68,
+      "high": 0.9
+    },
+    {
+      "strategy": "section",
+      "metric": "hit_at_5",
+      "mean": 0.9,
+      "low": 0.82,
+      "high": 0.98
+    },
+    {
+      "strategy": "semantic",
+      "metric": "hit_at_5",
+      "mean": 0.9,
+      "low": 0.8,
+      "high": 0.98
+    },
+    {
+      "strategy": "fixed",
+      "metric": "reciprocal_rank",
+      "mean": 0.6523333333333333,
+      "low": 0.5336666666666666,
+      "high": 0.7683333333333334
+    },
+    {
+      "strategy": "section",
+      "metric": "reciprocal_rank",
+      "mean": 0.72,
+      "low": 0.6166666666666667,
+      "high": 0.8183333333333335
+    },
+    {
+      "strategy": "semantic",
+      "metric": "reciprocal_rank",
+      "mean": 0.7503333333333333,
+      "low": 0.6456583333333333,
+      "high": 0.8486666666666668
+    },
+    {
+      "strategy": "fixed",
+      "metric": "coverage_at_5",
+      "mean": 0.893126386439946,
+      "low": 0.8055016102010426,
+      "high": 0.967207840859392
+    },
+    {
+      "strategy": "section",
+      "metric": "coverage_at_5",
+      "mean": 0.9175539215686274,
+      "low": 0.8375539215686274,
+      "high": 0.98
+    },
+    {
+      "strategy": "semantic",
+      "metric": "coverage_at_5",
+      "mean": 0.9179569892473118,
+      "low": 0.8379569892473119,
+      "high": 0.98
+    }
+  ],
+  "differences": [
+    {
+      "comparison": "section - fixed",
+      "metric": "hit_at_1",
+      "mean": 0.04,
+      "low": -0.08,
+      "high": 0.16,
+      "excludes_zero": false
+    },
+    {
+      "comparison": "semantic - fixed",
+      "metric": "hit_at_1",
+      "mean": 0.1,
+      "low": -0.04,
+      "high": 0.24,
+      "excludes_zero": false
+    },
+    {
+      "comparison": "semantic - section",
+      "metric": "hit_at_1",
+      "mean": 0.06,
+      "low": -0.08,
+      "high": 0.2,
+      "excludes_zero": false
+    },
+    {
+      "comparison": "section - fixed",
+      "metric": "hit_at_5",
+      "mean": 0.1,
+      "low": -0.02,
+      "high": 0.22,
+      "excludes_zero": false
+    },
+    {
+      "comparison": "semantic - fixed",
+      "metric": "hit_at_5",
+      "mean": 0.1,
+      "low": -0.02,
+      "high": 0.22,
+      "excludes_zero": false
+    },
+    {
+      "comparison": "semantic - section",
+      "metric": "hit_at_5",
+      "mean": 0.0,
+      "low": -0.1,
+      "high": 0.1,
+      "excludes_zero": false
+    },
+    {
+      "comparison": "section - fixed",
+      "metric": "reciprocal_rank",
+      "mean": 0.06766666666666667,
+      "low": -0.034,
+      "high": 0.1716666666666667,
+      "excludes_zero": false
+    },
+    {
+      "comparison": "semantic - fixed",
+      "metric": "reciprocal_rank",
+      "mean": 0.098,
+      "low": -0.02234166666666666,
+      "high": 0.22133333333333333,
+      "excludes_zero": false
+    },
+    {
+      "comparison": "semantic - section",
+      "metric": "reciprocal_rank",
+      "mean": 0.030333333333333334,
+      "low": -0.081675,
+      "high": 0.144,
+      "excludes_zero": false
+    },
+    {
+      "comparison": "section - fixed",
+      "metric": "coverage_at_5",
+      "mean": 0.02442753512868137,
+      "low": -0.07484124148482978,
+      "high": 0.12516355964448267,
+      "excludes_zero": false
+    },
+    {
+      "comparison": "semantic - fixed",
+      "metric": "coverage_at_5",
+      "mean": 0.024830602807365754,
+      "low": -0.05925763669014824,
+      "high": 0.11241647885320336,
+      "excludes_zero": false
+    },
+    {
+      "comparison": "semantic - section",
+      "metric": "coverage_at_5",
+      "mean": 0.00040306767868437455,
+      "low": -0.07959693232131562,
+      "high": 0.07556973434535104,
+      "excludes_zero": false
+    }
+  ]
+}

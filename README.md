@@ -789,6 +789,12 @@ The Streamlit dashboard provides a read-only interface for exploring completed r
 - Reference answers and annotated supporting passages
 - Experiment configuration
 - Result export controls
+- Home page with an animated overview and a pipeline walk-through
+- Live question search across all three strategies (needs `requirements.txt` as well)
+- Further analysis: bootstrap confidence intervals and an equal token budget comparison
+
+The further analysis is produced by `python -m src.further_analysis` and saved in
+`data/results/further_analysis/`; it does not change the primary results.
 
 ### Dashboard Installation
 
@@ -813,7 +819,7 @@ python -m venv .dashboard-venv
 Install dashboard dependencies:
 
 ```bash
-python -m pip install streamlit plotly pandas
+python -m pip install streamlit plotly pandas streamlit-lottie
 ```
 
 ### Launch the Dashboard
