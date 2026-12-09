@@ -9,18 +9,18 @@
   },
   "section": {
     "num_questions": 50,
-    "hit_rate_at_1": 0.58,
+    "hit_rate_at_1": 0.6,
     "hit_rate_at_3": 0.82,
     "hit_rate_at_5": 0.9,
-    "mrr_at_5": 0.71,
+    "mrr_at_5": 0.72,
     "mean_coverage_at_5": 0.9175539215686275
   },
   "semantic": {
     "num_questions": 50,
-    "hit_rate_at_1": 0.68,
-    "hit_rate_at_3": 0.84,
+    "hit_rate_at_1": 0.66,
+    "hit_rate_at_3": 0.82,
     "hit_rate_at_5": 0.9,
-    "mrr_at_5": 0.7663333333333333,
+    "mrr_at_5": 0.7503333333333333,
     "mean_coverage_at_5": 0.9179569892473118
   }
 }

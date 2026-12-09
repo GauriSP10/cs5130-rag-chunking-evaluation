@@ -65,12 +65,17 @@
         "score": 0.7735400199890137
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "The same kinds of parameters as a path operation function.",
     "gold_text": "It is just a function that can take all the same parameters that a path operation function can take:",
     "gold_source": "dependencies.html",
     "generated_answer": "A FastAPI dependency function can take parameters such as `q : str | None = None`, `skip : int = 0`, and `limit : int = 100`. These are the same types of parameters that a path operation function can take.",
+    "prompt_hash": "f715803a92f55d6eed7de2d017a8d870545299e54fd78dbb48d28e053cfd26c7",
+    "answer_reused": true,
     "generation_seconds": 131.245,
+    "original_generation_seconds": 131.245,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -141,12 +146,17 @@
         "score": 0.7703592777252197
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "Call it with the correct parameters, obtain its result, and assign that result to the path operation parameter.",
     "gold_text": "Whenever a new request arrives, FastAPI will take care of: Calling your dependency (\"dependable\") function with the correct parameters. Get the result from your function. Assign that result to the parameter in your path operation function .",
     "gold_source": "dependencies.html",
     "generated_answer": "When a new request arrives, FastAPI performs the following three steps with a dependency function:\n\n1. Calling the dependency (\"dependable\") function with the correct parameters.\n2. Getting the result from the function.\n3. Assigning that result to the parameter in the path operation function.",
+    "prompt_hash": "5a651004ceee94f1c03356a361553f44bce588ffae80685229ae77a153faac75",
+    "answer_reused": true,
     "generation_seconds": 107.054,
+    "original_generation_seconds": 107.054,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -217,12 +227,17 @@
         "score": 0.7853074669837952
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "Raised, because it is a Python exception.",
     "gold_text": "Because it's a Python exception, you don't return it, you raise it.",
     "gold_source": "handling_errors.html",
     "generated_answer": "HTTPException should be raised from Python code. This is evident from the evidence, which states: \"Because it's a Python exception, you don't return it, you raise it.\" Raising the exception terminates the request immediately and sends the HTTP error to the client, as opposed to returning a value which would continue executing the rest of the function.",
+    "prompt_hash": "678ce21218e86a71afcf0988e94134e6da32b27e66dd9d03f0ef1cf78d15b176",
+    "answer_reused": true,
     "generation_seconds": 99.968,
+    "original_generation_seconds": 99.968,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -293,12 +308,17 @@
         "score": 0.7952932119369507
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "RequestValidationError.",
     "gold_text": "When a request contains invalid data, FastAPI internally raises a RequestValidationError .",
     "gold_source": "handling_errors.html",
     "generated_answer": "FastAPI internally raises a RequestValidationError when a request contains invalid data.",
+    "prompt_hash": "31c8490c6a35fd3a19b6bd09709d4287118cd47ccde51fa0356d6a6f648f172c",
+    "answer_reused": true,
     "generation_seconds": 87.854,
+    "original_generation_seconds": 87.854,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -369,12 +389,17 @@
         "score": 0.8017823100090027
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "As the function argument with the corresponding name.",
     "gold_text": "The value of the path parameter item_id will be passed to your function as the argument item_id .",
     "gold_source": "path_params.html",
     "generated_answer": "A path parameter value is passed to its corresponding FastAPI function as an argument. For example, in the given evidence for the path `/items/{item_id}`, the value of `item_id` from the URL will be passed as the `item_id` argument to the `read_item` function.",
+    "prompt_hash": "f1ab8026f1152c52e37950c3aaad4f0e1ae0b07be9596a6bccac914d2c5de9de",
+    "answer_reused": true,
     "generation_seconds": 105.471,
+    "original_generation_seconds": 105.471,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -445,12 +470,17 @@
         "score": 0.6525229215621948
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "Routes are evaluated in declaration order; otherwise the dynamic route could capture me as user_id.",
     "gold_text": "Because path operations are evaluated in order, you need to make sure that the path for /users/me is declared before the one for /users/{user_id} :",
     "gold_source": "path_params.html",
     "generated_answer": "To ensure that the path for /users/me is declared before the one for /users/{user_id}, this prevents the latter from matching the former when \"me\" is passed as a parameter. If /users/{user_id} were defined first, it would incorrectly match /users/me, interpreting \"me\" as a user ID rather than recognizing it as a fixed path for the current user.",
+    "prompt_hash": "606b7134be5a7e5276ea7435ac7e3da0eec5705d3fa23aa8dfca30682cfdea7a",
+    "answer_reused": true,
     "generation_seconds": 104.471,
+    "original_generation_seconds": 104.471,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -521,12 +551,17 @@
         "score": 0.809388279914856
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "It interprets them as query parameters.",
     "gold_text": "When you declare other function parameters that are not part of the path parameters, they are automatically interpreted as \"query\" parameters.",
     "gold_source": "query_params.html",
     "generated_answer": "FastAPI identifies ordinary function parameters that are not declared in the URL path as \"query\" parameters. These parameters are automatically interpreted as query parameters when declared as function parameters in the route handler.",
+    "prompt_hash": "f8d74b831be620c3d2d36ca2da4a28a8dbd03528a9ba70d7c95708ecb6e18cc2",
+    "answer_reused": true,
     "generation_seconds": 101.857,
+    "original_generation_seconds": 101.857,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -597,12 +632,17 @@
         "score": 0.630552351474762
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "FastAPI uses its default value, False.",
     "gold_text": "If short is omitted, FastAPI uses its default value, which is False in this example.",
     "gold_source": "query_params.html",
     "generated_answer": "When the short parameter is omitted, FastAPI uses its default value, which is False in this example.",
+    "prompt_hash": "66e0bb984d8babea86ed8fb0f8c619b65e508f953f85027f2819192aab33a48e",
+    "answer_reused": true,
     "generation_seconds": 95.247,
+    "original_generation_seconds": 95.247,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -673,12 +713,17 @@
         "score": 0.6505980491638184
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "The request body is data sent by the client to the API; the response body is data sent by the API to the client.",
     "gold_text": "A request body is data sent by the client to your API. A response body is the data your API sends to the client.",
     "gold_source": "request_body.html",
     "generated_answer": "A request body is data sent by the client to your API, while a response body is the data your API sends back to the client.",
+    "prompt_hash": "2871724a1bfb12e7e0699b00354c559f94e6d6ec600e4aa02700fc94a3816c3a",
+    "answer_reused": true,
     "generation_seconds": 98.943,
+    "original_generation_seconds": 98.943,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -749,12 +794,17 @@
         "score": 0.7265961170196533
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "An attribute with a default is not required; without a default it is required. None can be used as an optional default.",
     "gold_text": "The same as when declaring query parameters, when a model attribute has a default value, it is not required. Otherwise, it is required. Use None to make it just optional.",
     "gold_source": "request_body.html",
     "generated_answer": "Whether a Pydantic model attribute is required in the tutorial is determined by its default value. If an attribute has a default value (such as `None`), it is not required. Otherwise, it is required.",
+    "prompt_hash": "8b45fd2429afa5f5032d450349cf9a5844e4dde74702e4bf883208c362617a8d",
+    "answer_reused": true,
     "generation_seconds": 85.278,
+    "original_generation_seconds": 85.278,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -825,12 +875,17 @@
         "score": 0.7176143527030945
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "OAuth2 sends the username and password as form data.",
     "gold_text": "This is because OAuth2 uses \"form data\" for sending the username and password .",
     "gold_source": "security_first_steps.html",
     "generated_answer": "python-multipart is not directly needed for the OAuth2 password flow example described in the evidence. The evidence mentions that the python-multipart package is included when using the \"fastapi[standard]\" command, but it is not required for handling the OAuth2 password flow itself, which focuses on sending username and password via a form.",
+    "prompt_hash": "bd821cffdcdb7f1c0da8d8fddd3f97e903cfc54beb44080ca5cb62d2e6693665",
+    "answer_reused": true,
     "generation_seconds": 100.241,
+    "original_generation_seconds": 100.241,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -901,12 +956,17 @@
         "score": 0.6963536739349365
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "401 Unauthorized.",
     "gold_text": "If it doesn't see an Authorization header, or the value doesn't have a Bearer token, it will respond with a 401 status code error ( UNAUTHORIZED ) directly.",
     "gold_source": "security_first_steps.html",
     "generated_answer": "401 UNAUTHORIZED",
+    "prompt_hash": "43677a781b92b8856dbe9b8e9dd00f8716f71dae5083aef811a1540087574a56",
+    "answer_reused": true,
     "generation_seconds": 92.986,
+    "original_generation_seconds": 92.986,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -977,12 +1037,17 @@
         "score": 0.709780216217041
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "httpx.",
     "gold_text": "To use TestClient , first install httpx .",
     "gold_source": "testing.html",
     "generated_answer": "Before using FastAPI TestClient, you need to install httpx.",
+    "prompt_hash": "ca27ab0b12ad5e9ca589bd2ffc5adac9e7a9f172586bf792b95bfd7ccbf92578",
+    "answer_reused": true,
     "generation_seconds": 90.867,
+    "original_generation_seconds": 90.867,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -1053,12 +1118,17 @@
         "score": 0.6817984580993652
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "No; test functions use normal def and client calls do not use await.",
     "gold_text": "Notice that the testing functions are normal def , not async def . And the calls to the client are also normal calls, not using await .",
     "gold_source": "testing.html",
     "generated_answer": "No, in the basic TestClient example provided, test functions are not asynchronous and do not require 'await' for client calls. The evidence states: \"Tip Notice that the testing functions are normal def, not async def. And the calls to the client are also normal calls, not using await.\"",
+    "prompt_hash": "ffc56e2ec62ffcc5d61d2899e3de5b2f6d1adc530b74318a818b86230577d80d",
+    "answer_reused": true,
     "generation_seconds": 101.114,
+    "original_generation_seconds": 101.114,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -1134,12 +1204,17 @@
         "score": 0.7571157217025757
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "The same kinds of parameters as a path operation function.",
     "gold_text": "It is just a function that can take all the same parameters that a path operation function can take:",
     "gold_source": "dependencies.html",
     "generated_answer": "A FastAPI dependency function can accept parameters in the same way that path operation functions do, including optional query parameters of types str and int with default values. Specifically, the provided evidence shows that it can take an optional query parameter q of type str, and optional query parameters skip and limit of type int with default values of 0 and 100 respectively.",
+    "prompt_hash": "e9eb5fe48f6edf27309b3acfe1fd779449fba379f2dd8af2a9cc39281b836957",
+    "answer_reused": true,
     "generation_seconds": 109.162,
+    "original_generation_seconds": 109.162,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -1215,12 +1290,17 @@
         "score": 0.7592673301696777
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "Call it with the correct parameters, obtain its result, and assign that result to the path operation parameter.",
     "gold_text": "Whenever a new request arrives, FastAPI will take care of: Calling your dependency (\"dependable\") function with the correct parameters. Get the result from your function. Assign that result to the parameter in your path operation function .",
     "gold_source": "dependencies.html",
     "generated_answer": "Based on the provided evidence, when a new request arrives, FastAPI performs the following three steps with a dependency function:\n\n1. It takes care of executing the dependency function.\n2. It extracts the results from the execution of the dependency function.\n3. It \"injects\" these results into the path operation function.",
+    "prompt_hash": "b3931526b3eb9eba257f7cb3b2026ec993c5ff54830e1d5e3e0db8f8cf7e3d35",
+    "answer_reused": true,
     "generation_seconds": 114.748,
+    "original_generation_seconds": 114.748,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -1296,12 +1376,17 @@
         "score": 0.7695736885070801
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "Raised, because it is a Python exception.",
     "gold_text": "Because it's a Python exception, you don't return it, you raise it.",
     "gold_source": "handling_errors.html",
     "generated_answer": "HTTPException should be raised from Python code, not returned. This is because HTTPException is a normal Python exception with additional data relevant for APIs. When raised, it terminates the request right away and sends the HTTP error to the client without running the rest of the code in the path operation function.",
+    "prompt_hash": "533d73d5332c1ecb626035ece67e506ad5dfbd117c9f5bd84c5a7bc896bc6b22",
+    "answer_reused": true,
     "generation_seconds": 112.864,
+    "original_generation_seconds": 112.864,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -1377,12 +1462,17 @@
         "score": 0.7862377166748047
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "RequestValidationError.",
     "gold_text": "When a request contains invalid data, FastAPI internally raises a RequestValidationError .",
     "gold_source": "handling_errors.html",
     "generated_answer": "FastAPI internally raises a RequestValidationError when a request contains invalid data.",
+    "prompt_hash": "af89df0d9c1988f3971f29f922d5cf312399142477fd52a7e3556854c7f29b24",
+    "answer_reused": true,
     "generation_seconds": 133.803,
+    "original_generation_seconds": 133.803,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -1458,12 +1548,17 @@
         "score": 0.8110855221748352
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "As the function argument with the corresponding name.",
     "gold_text": "The value of the path parameter item_id will be passed to your function as the argument item_id .",
     "gold_source": "path_params.html",
     "generated_answer": "A path parameter value is passed to its corresponding FastAPI function as an argument. For example, in the given evidence for the route `\"/items/ {item_id} \"`, the value of the path parameter `item_id` is passed as the `item_id` argument to the `read_item` function, as shown below:\n\n```python\n@app.get(\"/items/ {item_id} \")\nasync def read_item(item_id: int):\n    return {\"item_id\": item_id}\n```\n\nIn this case, if you access the URL `http://127.0.0.1:8000/items/foo`, the value `\"foo\"` will be passed to the function as the `item_id` argument, resulting in a response of:\n\n```json\n{\n  \"item_id\": \"foo\"\n}\n```",
+    "prompt_hash": "f39462765f436a7c061644669a4066a0e31df3a516ebed000f6114083e3f089a",
+    "answer_reused": true,
     "generation_seconds": 135.583,
+    "original_generation_seconds": 135.583,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -1539,12 +1634,17 @@
         "score": 0.6114879846572876
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "Routes are evaluated in declaration order; otherwise the dynamic route could capture me as user_id.",
     "gold_text": "Because path operations are evaluated in order, you need to make sure that the path for /users/me is declared before the one for /users/{user_id} :",
     "gold_source": "path_params.html",
     "generated_answer": "To ensure that the path for /users/me does not match the path for /users/{user_id} when it receives a parameter user_id with a value of \"me\", /users/me must be declared before /users/{user_id}. This is because path operations are evaluated in order, and if /users/{user_id} were defined first, it would catch the \"/users/me\" URL as well, interpreting \"me\" as a user_id parameter.",
+    "prompt_hash": "1163ec2f0b778d77fb44b2a5c0cb65143887888b8091f6ee0d9749c256da15ce",
+    "answer_reused": true,
     "generation_seconds": 138.711,
+    "original_generation_seconds": 138.711,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -1620,12 +1720,17 @@
         "score": 0.8068150281906128
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "It interprets them as query parameters.",
     "gold_text": "When you declare other function parameters that are not part of the path parameters, they are automatically interpreted as \"query\" parameters.",
     "gold_source": "query_params.html",
     "generated_answer": "FastAPI identifies ordinary function parameters that are not declared in the URL path as \"query\" parameters. They are automatically interpreted as query parameters and are extracted from the query part of the URL, which is the set of key-value pairs after the \"?\" in a URL, separated by \"&\" characters.",
+    "prompt_hash": "b0becdb0f2597929451fd6b3021567feb8811bc4bc61f603e74fa6ee131f30b1",
+    "answer_reused": true,
     "generation_seconds": 101.075,
+    "original_generation_seconds": 101.075,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -1701,12 +1806,17 @@
         "score": 0.6182302236557007
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "FastAPI uses its default value, False.",
     "gold_text": "If short is omitted, FastAPI uses its default value, which is False in this example.",
     "gold_source": "query_params.html",
     "generated_answer": "When the short parameter is omitted, FastAPI uses its default value, which is False in this example.",
+    "prompt_hash": "5e1713c74c47c9ff57b4b48d8e44e6fafef3db5cc51b17dc34d6bc5364ec94ec",
+    "answer_reused": true,
     "generation_seconds": 143.495,
+    "original_generation_seconds": 143.495,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -1782,12 +1892,17 @@
         "score": 0.6750190258026123
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "The request body is data sent by the client to the API; the response body is data sent by the API to the client.",
     "gold_text": "A request body is data sent by the client to your API. A response body is the data your API sends to the client.",
     "gold_source": "request_body.html",
     "generated_answer": "A request body is data sent by the client to your API, while a response body is the data your API sends to the client.",
+    "prompt_hash": "8f335126d01277cbe96c3a9208c0fa9c60e3b06f6c9dccd83f3fc2573542906f",
+    "answer_reused": true,
     "generation_seconds": 123.252,
+    "original_generation_seconds": 123.252,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -1863,12 +1978,17 @@
         "score": 0.6949582695960999
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "An attribute with a default is not required; without a default it is required. None can be used as an optional default.",
     "gold_text": "The same as when declaring query parameters, when a model attribute has a default value, it is not required. Otherwise, it is required. Use None to make it just optional.",
     "gold_source": "request_body.html",
     "generated_answer": "Whether a Pydantic model attribute is required in the tutorial is determined by its default value. If an attribute has a default value, it is not required; otherwise, it is required. For example, in the `Item` class, `name` does not have a default value and thus is required, while `description` and `tax` have default values of `None` and are therefore optional.",
+    "prompt_hash": "b1fad1831096ec5911c2652a186420f59dea08623f111412edb33ac42d65cfd2",
+    "answer_reused": true,
     "generation_seconds": 90.019,
+    "original_generation_seconds": 90.019,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -1944,12 +2064,17 @@
         "score": 0.7058097124099731
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "OAuth2 sends the username and password as form data.",
     "gold_text": "This is because OAuth2 uses \"form data\" for sending the username and password .",
     "gold_source": "security_first_steps.html",
     "generated_answer": "Insufficient evidence.",
+    "prompt_hash": "ae93396a33756a9ff09ad3459fa1181447705d1c82f224f1bfdb347706831b94",
+    "answer_reused": true,
     "generation_seconds": 131.073,
+    "original_generation_seconds": 131.073,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": true
@@ -2025,12 +2150,17 @@
         "score": 0.6811819076538086
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "401 Unauthorized.",
     "gold_text": "If it doesn't see an Authorization header, or the value doesn't have a Bearer token, it will respond with a 401 status code error ( UNAUTHORIZED ) directly.",
     "gold_source": "security_first_steps.html",
     "generated_answer": "401",
+    "prompt_hash": "ba046be29a4b36168ec3311436da7d549077fbc3833b9088116d6374986910f1",
+    "answer_reused": true,
     "generation_seconds": 132.105,
+    "original_generation_seconds": 132.105,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -2058,16 +2188,16 @@
         "score": 0.8030859231948853
       },
       {
-        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" :",
+        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title",
         "start": 5790,
-        "end": 7150,
+        "end": 7147,
         "start_token": 1693,
-        "end_token": 2159,
+        "end_token": 2157,
         "source": "testing.html",
         "chunk_id": "testing_6",
         "section_path": "Testing > Testing: extended example > Extended testing file",
         "rank": 2,
-        "score": 0.7670695185661316
+        "score": 0.7674404382705688
       },
       {
         "text": "Testing Thanks to Starlette , testing FastAPI applications is easy and enjoyable. It is based on HTTPX , which in turn is designed based on Requests, so it's very familiar and intuitive. With it, you can use pytest directly with FastAPI .",
@@ -2106,12 +2236,17 @@
         "score": 0.7333693504333496
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "httpx.",
     "gold_text": "To use TestClient , first install httpx .",
     "gold_source": "testing.html",
     "generated_answer": "Before using FastAPI TestClient, you must install httpx.",
-    "generation_seconds": 96.053,
+    "prompt_hash": "83fd6c82a6db99d5d43d12715a4b31422bc34c3e114d27d2481708f35376f3b8",
+    "answer_reused": false,
+    "generation_seconds": 119.516,
+    "original_generation_seconds": null,
+    "new_generation_seconds": 119.516,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -2151,16 +2286,16 @@
         "score": 0.7277089953422546
       },
       {
-        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" :",
+        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title",
         "start": 5790,
-        "end": 7150,
+        "end": 7147,
         "start_token": 1693,
-        "end_token": 2159,
+        "end_token": 2157,
         "source": "testing.html",
         "chunk_id": "testing_6",
         "section_path": "Testing > Testing: extended example > Extended testing file",
         "rank": 3,
-        "score": 0.6725296378135681
+        "score": 0.6726807355880737
       },
       {
         "text": "Testing file Then you could have a file test_main.py with your tests. It could live on the same Python package (the same directory with a __init__.py file): . \u251c\u2500\u2500 app \u2502\u00a0\u00a0 \u251c\u2500\u2500 __init__.py \u2502\u00a0\u00a0 \u251c\u2500\u2500 main.py \u2502\u00a0\u00a0 \u2514\u2500\u2500 test_main.py Because this file is in the same package, you can use relative imports to import the object app from the main module ( main.py ): Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_main (): response = client . get ( \"/\" ) assert response . status_code == 200 assert response . json () == { \"msg\" : \"Hello World\" } ...and have the code for the tests just like before. Testing: extended example Now let's extend this example and add more details to see how to test different parts.",
@@ -2175,24 +2310,29 @@
         "score": 0.6588954925537109
       },
       {
-        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"",
+        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\"",
         "start": 7627,
-        "end": 8956,
+        "end": 8952,
         "start_token": 2318,
-        "end_token": 2766,
+        "end_token": 2764,
         "source": "testing.html",
         "chunk_id": "testing_8",
         "section_path": "Testing > Testing: extended example > Extended testing file",
         "rank": 5,
-        "score": 0.6443406939506531
+        "score": 0.6440086960792542
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "No; test functions use normal def and client calls do not use await.",
     "gold_text": "Notice that the testing functions are normal def , not async def . And the calls to the client are also normal calls, not using await .",
     "gold_source": "testing.html",
-    "generated_answer": "No, in the basic TestClient example provided, test functions are not asynchronous; they are defined with `def` instead of `async def`. Similarly, client calls do not require `await`; they are made as normal function calls. This is to allow the use of pytest directly without complications.",
-    "generation_seconds": 105.139,
+    "generated_answer": "No, in the basic TestClient example provided, test functions are not asynchronous; they are defined with `def` instead of `async def`. Similarly, calls to the client do not require `await`; they are made as normal function calls. This is consistent with standard pytest practices.",
+    "prompt_hash": "8cb4e66ab04535b7881e1fd174b44c1cc5b1e088ab7a9840c97793f64a2b427f",
+    "answer_reused": false,
+    "generation_seconds": 98.666,
+    "original_generation_seconds": null,
+    "new_generation_seconds": 98.666,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -2252,23 +2392,28 @@
         "score": 0.7651169300079346
       },
       {
-        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : dict = Depends ( common_parameters )): return commons @app . get ( \"/users/\" ) async def read_users ( commons : dict = Depends ( common_parameters )): return commons Although you use Depends in the parameters of your function the same way you use Body , Query , etc, Depends works a bit differently. You only give Depends a single parameter. This parameter must be something like a function. You don't call it directly (don't add the parenthesis at the end), you just pass it as a parameter to Depends() . And that function takes parameters in the same way that path operation functions do. Tip You'll see what other \"things\", apart from functions, can be used as dependencies in the next chapter.",
-        "start": 4739,
+        "text": "Python 3.10+ from typing import Annotated from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons @app . get ( \"/users/\" ) async def read_users ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons \ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : dict = Depends ( common_parameters )): return commons @app . get ( \"/users/\" ) async def read_users ( commons : dict = Depends ( common_parameters )): return commons Although you use Depends in the parameters of your function the same way you use Body , Query , etc, Depends works a bit differently. You only give Depends a single parameter. This parameter must be something like a function. You don't call it directly (don't add the parenthesis at the end), you just pass it as a parameter to Depends() . And that function takes parameters in the same way that path operation functions do. Tip You'll see what other \"things\", apart from functions, can be used as dependencies in the next chapter.",
+        "start": 4247,
         "end": 5806,
-        "start_token": 1289,
+        "start_token": 1133,
         "end_token": 1569,
         "source": "dependencies.html",
         "chunk_id": "dependencies_6",
         "rank": 5,
-        "score": 0.752368688583374
+        "score": 0.7568058371543884
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "The same kinds of parameters as a path operation function.",
     "gold_text": "It is just a function that can take all the same parameters that a path operation function can take:",
     "gold_source": "dependencies.html",
-    "generated_answer": "Based on the provided evidence, a FastAPI dependency function can accept parameters in the same way that path operation functions do. However, specific examples are not given for the types of parameters that can be accepted. Therefore, we can infer that they can accept various types of parameters as needed by the developer, such as query parameters, request body data, headers, or any other data relevant to the function's purpose.",
-    "generation_seconds": 89.82,
+    "generated_answer": "Based on the provided evidence, a FastAPI dependency function can accept parameters in the same way that path operation functions do. There is no specific limitation or requirement mentioned regarding the types of parameters; they can be any valid parameters that a normal path operation function would accept, such as query parameters, request body data, headers, etc. However, the evidence does not explicitly list all possible parameter types but implies that dependency functions can accept various kinds of parameters typical for path operation functions.",
+    "prompt_hash": "124e213ea508db7b68ab10d22d5838ebe03ab941a7697577cc9b0195ad1dd67f",
+    "answer_reused": false,
+    "generation_seconds": 91.849,
+    "original_generation_seconds": null,
+    "new_generation_seconds": 91.849,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -2339,12 +2484,17 @@
         "score": 0.7638804912567139
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "Call it with the correct parameters, obtain its result, and assign that result to the path operation parameter.",
     "gold_text": "Whenever a new request arrives, FastAPI will take care of: Calling your dependency (\"dependable\") function with the correct parameters. Get the result from your function. Assign that result to the parameter in your path operation function .",
     "gold_source": "dependencies.html",
     "generated_answer": "Step 1: FastAPI calls the dependency (\"dependable\") function with the correct parameters.\nStep 2: It gets the result from the dependency function.\nStep 3: It assigns that result to the parameter in the path operation function.",
+    "prompt_hash": "915b9a529c87977ba63e11edf92fb8e4f229f28842c6153c9161b9a1aa4ffcf3",
+    "answer_reused": true,
     "generation_seconds": 84.16,
+    "original_generation_seconds": 84.16,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -2415,12 +2565,17 @@
         "score": 0.7773306965827942
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "Raised, because it is a Python exception.",
     "gold_text": "Because it's a Python exception, you don't return it, you raise it.",
     "gold_source": "handling_errors.html",
     "generated_answer": "HTTPException should be raised from Python code, not returned. This is because HTTPException is a normal Python exception with additional data relevant for APIs. When you raise it, the request is terminated right away and the error is sent to the client as an HTTP response.",
+    "prompt_hash": "23c458d5d35deb88f5c62631261faa4a9cb3646b3a8f9168cfedb55c7b0722df",
+    "answer_reused": true,
     "generation_seconds": 123.193,
+    "original_generation_seconds": 123.193,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -2491,12 +2646,17 @@
         "score": 0.7862377166748047
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "RequestValidationError.",
     "gold_text": "When a request contains invalid data, FastAPI internally raises a RequestValidationError .",
     "gold_source": "handling_errors.html",
     "generated_answer": "FastAPI internally raises a RequestValidationError when a request contains invalid data.",
+    "prompt_hash": "ccada721bb24b4ff1c6d6542dc3e75adca7042e7b35ba9502702a301f1b6a2c5",
+    "answer_reused": true,
     "generation_seconds": 131.443,
+    "original_generation_seconds": 131.443,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -2567,12 +2727,17 @@
         "score": 0.7973945140838623
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "As the function argument with the corresponding name.",
     "gold_text": "The value of the path parameter item_id will be passed to your function as the argument item_id .",
     "gold_source": "path_params.html",
     "generated_answer": "A path parameter value is passed to its corresponding FastAPI function as an argument. For example, in the provided evidence for the route `\"/items/ {item_id} \"`, the value of the path parameter `item_id` is passed as the `item_id` argument to the `read_item` function.",
+    "prompt_hash": "7065664a962104a20ee01afbda41bd57b235d83e1b64cf739e54faee072f4af2",
+    "answer_reused": true,
     "generation_seconds": 137.37,
+    "original_generation_seconds": 137.37,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -2643,12 +2808,17 @@
         "score": 0.6226603388786316
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "Routes are evaluated in declaration order; otherwise the dynamic route could capture me as user_id.",
     "gold_text": "Because path operations are evaluated in order, you need to make sure that the path for /users/me is declared before the one for /users/{user_id} :",
     "gold_source": "path_params.html",
     "generated_answer": "Because path operations are evaluated in order, the path for /users/me needs to be declared before /users/{user_id} to ensure that \"/users/me\" is matched correctly and does not get confused with a user ID of \"me\".",
+    "prompt_hash": "d34099e28c07b08c4a7336227e7b5a7ef6814ee0c7a0bb82579aa1fb7932a579",
+    "answer_reused": true,
     "generation_seconds": 111.334,
+    "original_generation_seconds": 111.334,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -2719,12 +2889,17 @@
         "score": 0.8048103451728821
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "It interprets them as query parameters.",
     "gold_text": "When you declare other function parameters that are not part of the path parameters, they are automatically interpreted as \"query\" parameters.",
     "gold_source": "query_params.html",
     "generated_answer": "FastAPI identifies ordinary function parameters that are not declared in the URL path as query parameters. These parameters are automatically interpreted as \"query\" parameters and can be accessed via the URL's query string, which is the set of key-value pairs that follow the \"?\" in a URL, separated by \"&\" characters.",
+    "prompt_hash": "4882792193ef57021120b148474285a4d6bfa0a394037e4788f5fb9b5656b0f9",
+    "answer_reused": true,
     "generation_seconds": 109.83,
+    "original_generation_seconds": 109.83,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -2795,12 +2970,17 @@
         "score": 0.6305049657821655
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "FastAPI uses its default value, False.",
     "gold_text": "If short is omitted, FastAPI uses its default value, which is False in this example.",
     "gold_source": "query_params.html",
     "generated_answer": "When the short parameter is omitted, FastAPI uses its default value, which is False.",
+    "prompt_hash": "d4c16b05ab2c1c79c757a573ac0b310b54aceeef54ba3396c45732f97f9f37c7",
+    "answer_reused": true,
     "generation_seconds": 68.129,
+    "original_generation_seconds": 68.129,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -2871,12 +3051,17 @@
         "score": 0.6355260610580444
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "The request body is data sent by the client to the API; the response body is data sent by the API to the client.",
     "gold_text": "A request body is data sent by the client to your API. A response body is the data your API sends to the client.",
     "gold_source": "request_body.html",
     "generated_answer": "A request body is data sent by the client to your API when making a request, while a response body is the data your API sends back to the client as a response.",
+    "prompt_hash": "650366337aaba4e4ed1cfe1c9252194aa0b716be894c3f5572747f1801057b51",
+    "answer_reused": true,
     "generation_seconds": 70.498,
+    "original_generation_seconds": 70.498,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -2947,12 +3132,17 @@
         "score": 0.7052047252655029
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "An attribute with a default is not required; without a default it is required. None can be used as an optional default.",
     "gold_text": "The same as when declaring query parameters, when a model attribute has a default value, it is not required. Otherwise, it is required. Use None to make it just optional.",
     "gold_source": "request_body.html",
     "generated_answer": "Use None to make it just optional. For example, this model above declares a JSON \"object\" (or Python dict) like: \n{ \"name\": \"Foo\", \"description\": \"An optional description\", \"price\": 45.2, \"tax\": 3.5 }\n...as description and tax are optional (with a default value of None), this JSON \"object\" would also be valid:\n{ \"name\": \"Foo\", \"price\": 45.2 }",
+    "prompt_hash": "7b59a96caa7aa994f6b6157faf5b644663a6b833023de7a51e1f67bd94b98f5e",
+    "answer_reused": true,
     "generation_seconds": 85.706,
+    "original_generation_seconds": 85.706,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -3023,12 +3213,17 @@
         "score": 0.7118179798126221
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "OAuth2 sends the username and password as form data.",
     "gold_text": "This is because OAuth2 uses \"form data\" for sending the username and password .",
     "gold_source": "security_first_steps.html",
     "generated_answer": "Insufficient evidence.",
+    "prompt_hash": "379e0eea424351a15dce810598b60c26e2cbce1f5064c35d9ff52dabd16e4739",
+    "answer_reused": true,
     "generation_seconds": 87.728,
+    "original_generation_seconds": 87.728,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": true
@@ -3099,12 +3294,17 @@
         "score": 0.6797400712966919
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "401 Unauthorized.",
     "gold_text": "If it doesn't see an Authorization header, or the value doesn't have a Bearer token, it will respond with a 401 status code error ( UNAUTHORIZED ) directly.",
     "gold_source": "security_first_steps.html",
     "generated_answer": "401",
+    "prompt_hash": "6f98365166629a6a4cf6b64034ba9bef13bae208d3532a661ce36d646cfbd31f",
+    "answer_reused": true,
     "generation_seconds": 121.617,
+    "original_generation_seconds": 121.617,
+    "new_generation_seconds": null,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -3131,15 +3331,15 @@
         "score": 0.8055099248886108
       },
       {
-        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" :",
+        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title",
         "start": 5790,
-        "end": 7150,
+        "end": 7147,
         "start_token": 1693,
-        "end_token": 2159,
+        "end_token": 2157,
         "source": "testing.html",
         "chunk_id": "testing_5",
         "rank": 2,
-        "score": 0.7670695185661316
+        "score": 0.7674404382705688
       },
       {
         "text": "Separating tests In a real application, you probably would have your tests in a different file. And your FastAPI application might also be composed of several files/modules, etc. FastAPI app file Let's say you have a file structure as described in Bigger Applications : . \u251c\u2500\u2500 app \u2502\u00a0\u00a0 \u251c\u2500\u2500 __init__.py \u2502\u00a0\u00a0 \u2514\u2500\u2500 main.py In the file main.py you have your FastAPI app: Python 3.10+ from fastapi import FastAPI app = FastAPI () @app . get ( \"/\" ) async def read_main (): return { \"msg\" : \"Hello World\" } Testing file Then you could have a file test_main.py with your tests. It could live on the same Python package (the same directory with a __init__.py file): . \u251c\u2500\u2500 app \u2502\u00a0\u00a0 \u251c\u2500\u2500 __init__.py \u2502\u00a0\u00a0 \u251c\u2500\u2500 main.py \u2502\u00a0\u00a0 \u2514\u2500\u2500 test_main.py Because this file is in the same package, you can use relative imports to import the object app from the main module ( main.py ): Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_main (): response = client . get ( \"/\" ) assert response . status_code == 200 assert response . json () == { \"msg\" : \"Hello World\" }",
@@ -3175,12 +3375,17 @@
         "score": 0.7394939064979553
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "httpx.",
     "gold_text": "To use TestClient , first install httpx .",
     "gold_source": "testing.html",
     "generated_answer": "The package that must be installed before using FastAPI TestClient is httpx. This can be seen in the evidence where it states, \"Add it to your project: $ uv add httpx\".",
-    "generation_seconds": 137.697,
+    "prompt_hash": "d2697a78d6f9c4deb0b5f8ddf8efa49b6ee039f80858c8f0a72556ee1a70ced9",
+    "answer_reused": false,
+    "generation_seconds": 110.261,
+    "original_generation_seconds": null,
+    "new_generation_seconds": 110.261,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false
@@ -3218,15 +3423,15 @@
         "score": 0.6836127042770386
       },
       {
-        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" :",
+        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title",
         "start": 5790,
-        "end": 7150,
+        "end": 7147,
         "start_token": 1693,
-        "end_token": 2159,
+        "end_token": 2157,
         "source": "testing.html",
         "chunk_id": "testing_5",
         "rank": 3,
-        "score": 0.6725296378135681
+        "score": 0.6726807355880737
       },
       {
         "text": "Whenever you need the client to pass information in the request and you don't know how to, you can search (Google) how to do it in httpx , or even how to do it with requests , as HTTPX's design is based on Requests' design. Then you just do the same in your tests.",
@@ -3251,12 +3456,17 @@
         "score": 0.6493030786514282
       }
     ],
+    "experiment_version": "v2",
     "model": "qwen2.5:7b",
     "gold_answer": "No; test functions use normal def and client calls do not use await.",
     "gold_text": "Notice that the testing functions are normal def , not async def . And the calls to the client are also normal calls, not using await .",
     "gold_source": "testing.html",
-    "generated_answer": "No, in the basic TestClient example provided, test functions are not asynchronous and do not require 'await' for client calls. The testing functions are defined using 'def' instead of 'async def', and the client methods are called without 'await'.",
-    "generation_seconds": 65.099,
+    "generated_answer": "No, in the basic TestClient example, test functions are not asynchronous and client calls do not require 'await'. The testing functions are defined using 'def' and the calls to the client are normal calls, not using 'await'. This allows the use of pytest directly without complications.",
+    "prompt_hash": "a4c44b7d84be010f7c07709c3d16d61595c333c84b888baab90f2a08c3ced9e9",
+    "answer_reused": false,
+    "generation_seconds": 59.008,
+    "original_generation_seconds": null,
+    "new_generation_seconds": 59.008,
     "answer_correct": null,
     "answer_grounded": null,
     "abstained": false

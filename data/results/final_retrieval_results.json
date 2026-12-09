@@ -6000,16 +6000,16 @@
         "score": 0.6401309967041016
       },
       {
-        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"",
+        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\"",
         "start": 7627,
-        "end": 8956,
+        "end": 8952,
         "start_token": 2318,
-        "end_token": 2766,
+        "end_token": 2764,
         "source": "testing.html",
         "chunk_id": "testing_8",
         "section_path": "Testing > Testing: extended example > Extended testing file",
         "rank": 5,
-        "score": 0.6318051815032959
+        "score": 0.6327630281448364
       }
     ]
   },
@@ -6396,16 +6396,16 @@
         "score": 0.8030859231948853
       },
       {
-        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" :",
+        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title",
         "start": 5790,
-        "end": 7150,
+        "end": 7147,
         "start_token": 1693,
-        "end_token": 2159,
+        "end_token": 2157,
         "source": "testing.html",
         "chunk_id": "testing_6",
         "section_path": "Testing > Testing: extended example > Extended testing file",
         "rank": 2,
-        "score": 0.7670695185661316
+        "score": 0.7674404382705688
       },
       {
         "text": "Testing Thanks to Starlette , testing FastAPI applications is easy and enjoyable. It is based on HTTPX , which in turn is designed based on Requests, so it's very familiar and intuitive. With it, you can use pytest directly with FastAPI .",
@@ -6468,16 +6468,16 @@
         "score": 0.8309062719345093
       },
       {
-        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" :",
+        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title",
         "start": 5790,
-        "end": 7150,
+        "end": 7147,
         "start_token": 1693,
-        "end_token": 2159,
+        "end_token": 2157,
         "source": "testing.html",
         "chunk_id": "testing_6",
         "section_path": "Testing > Testing: extended example > Extended testing file",
         "rank": 2,
-        "score": 0.7237421274185181
+        "score": 0.7239412069320679
       },
       {
         "text": "Run it After that, you just need to install pytest . Add it to your project: $ uv add pytest ---> 100% It will detect the files and tests automatically, execute them, and report the results back to you. Run the tests with: $ uv run pytest ================ test session starts ================ platform linux -- Python 3.6.9, pytest-5.3.5, py-1.8.1, pluggy-0.13.1 rootdir: /home/user/code/superawesome-cli/app plugins: forked-1.1.3, xdist-1.31.0, cov-2.8.1 collected 6 items ---> 100% test_main.py <span style=\"color: green; white-space: pre;\">......                            [100%]</span> <span style=\"color: green;\">================= 1 passed in 0.03s =================</span>",
@@ -6552,16 +6552,16 @@
         "score": 0.7277089953422546
       },
       {
-        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" :",
+        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title",
         "start": 5790,
-        "end": 7150,
+        "end": 7147,
         "start_token": 1693,
-        "end_token": 2159,
+        "end_token": 2157,
         "source": "testing.html",
         "chunk_id": "testing_6",
         "section_path": "Testing > Testing: extended example > Extended testing file",
         "rank": 3,
-        "score": 0.6725296378135681
+        "score": 0.6726807355880737
       },
       {
         "text": "Testing file Then you could have a file test_main.py with your tests. It could live on the same Python package (the same directory with a __init__.py file): . \u251c\u2500\u2500 app \u2502\u00a0\u00a0 \u251c\u2500\u2500 __init__.py \u2502\u00a0\u00a0 \u251c\u2500\u2500 main.py \u2502\u00a0\u00a0 \u2514\u2500\u2500 test_main.py Because this file is in the same package, you can use relative imports to import the object app from the main module ( main.py ): Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_main (): response = client . get ( \"/\" ) assert response . status_code == 200 assert response . json () == { \"msg\" : \"Hello World\" } ...and have the code for the tests just like before. Testing: extended example Now let's extend this example and add more details to see how to test different parts.",
@@ -6576,16 +6576,16 @@
         "score": 0.6588954925537109
       },
       {
-        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"",
+        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\"",
         "start": 7627,
-        "end": 8956,
+        "end": 8952,
         "start_token": 2318,
-        "end_token": 2766,
+        "end_token": 2764,
         "source": "testing.html",
         "chunk_id": "testing_8",
         "section_path": "Testing > Testing: extended example > Extended testing file",
         "rank": 5,
-        "score": 0.6443406939506531
+        "score": 0.6440086960792542
       }
     ]
   },
@@ -6624,16 +6624,16 @@
         "score": 0.8089051246643066
       },
       {
-        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" :",
+        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title",
         "start": 5790,
-        "end": 7150,
+        "end": 7147,
         "start_token": 1693,
-        "end_token": 2159,
+        "end_token": 2157,
         "source": "testing.html",
         "chunk_id": "testing_6",
         "section_path": "Testing > Testing: extended example > Extended testing file",
         "rank": 3,
-        "score": 0.7938991189002991
+        "score": 0.7947273254394531
       },
       {
         "text": "Using TestClient Note To use TestClient , first install httpx . Add it to your project: $ uv add httpx Import TestClient . Create a TestClient by passing your FastAPI application to it. Create functions with a name that starts with test_ (this is a standard pytest convention). Use the TestClient object the same way as you do with httpx . Write simple assert statements with the standard Python expressions that you need to check (again, standard pytest ). Python 3.10+ from fastapi import FastAPI from fastapi.testclient import TestClient app = FastAPI () @app . get ( \"/\" ) async def read_main (): return { \"msg\" : \"Hello World\" } client = TestClient ( app ) def test_read_main (): response = client . get ( \"/\" ) assert response . status_code == 200 assert response . json () == { \"msg\" : \"Hello World\" } Tip Notice that the testing functions are normal def , not async def . And the calls to the client are also normal calls, not using await . This allows you to use pytest directly without complications. Technical Details You could also use from starlette.testclient import TestClient . FastAPI provides the same starlette.testclient as fastapi.testclient just as a convenience for you, the developer. But it comes directly from Starlette. Tip If you want to call async functions in your tests apart from sending requests to your FastAPI application (e.g. asynchronous database functions), have a look at the Async Tests in the advanced tutorial. Separating tests In a real application, you probably would have your tests in a different file. And your FastAPI application might also be composed of several files/modules, etc.",
@@ -6737,12 +6737,24 @@
     "strategy": "section",
     "question_id": "f048",
     "question": "Which TestClient request arguments should you use for JSON bodies and form data?",
-    "hit_at_1": 0,
+    "hit_at_1": 1,
     "hit_at_3": 1,
     "hit_at_5": 1,
-    "reciprocal_rank": 0.5,
+    "reciprocal_rank": 1.0,
     "coverage_at_5": 1.0,
     "retrieved_chunks": [
+      {
+        "text": ": \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" : \"Bazz\" , \"description\" : \"Drop the bazz\" }, ) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_create_existing_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foo\" , \"title\" : \"The Foo ID Stealers\" , \"description\" : \"There goes my stealer\" , }, ) assert response . status_code == 409 assert response . json () == { \"detail\" : \"Item already exists\" } Whenever you need the client to pass information in the request and you don't know how to, you can search (Google) how to do it in httpx , or even how to do it with requests , as HTTPX's design is based on Requests' design. Then you just do the same in your tests. E.g.: To pass a path or query parameter, add it to the URL itself. To pass a JSON body, pass a Python object (e.g. a dict ) to the parameter json . If you need to send Form Data instead of JSON, use the data parameter instead. To pass headers , use a dict in the headers parameter. For cookies , a dict in the cookies parameter. For more information about how to pass data to the backend (using httpx or the TestClient ) check the HTTPX documentation . Note Note that the TestClient receives data that can be converted to JSON, not Pydantic models. If you have a Pydantic model in your test and you want to send its data to the application during testing, you can use the jsonable_encoder described in JSON Compatible Encoder .",
+        "start": 8953,
+        "end": 10473,
+        "start_token": 2764,
+        "end_token": 3202,
+        "source": "testing.html",
+        "chunk_id": "testing_9",
+        "section_path": "Testing > Testing: extended example > Extended testing file",
+        "rank": 1,
+        "score": 0.7876968383789062
+      },
       {
         "text": "Request Body When you need to send data from a client (let's say, a browser) to your API, you send it as a request body . A request body is data sent by the client to your API. A response body is the data your API sends to the client. Your API almost always has to send a response body. But clients don't necessarily need to send request bodies all the time, sometimes they only request a path, maybe with some query parameters, but don't send a body. To declare a request body, you use Pydantic models with all their power and benefits. Note To send data, you should use one of: POST (the most common), PUT , DELETE or PATCH . Sending a body with a GET request has an undefined behavior in the specifications, nevertheless, it is supported by FastAPI, only for very complex/extreme use cases. As it is discouraged, the interactive docs with Swagger UI won't show the documentation for the body when using GET , and proxies in the middle might not support it.",
         "start": 0,
@@ -6752,20 +6764,8 @@
         "source": "request_body.html",
         "chunk_id": "request_body_0",
         "section_path": "Request Body",
-        "rank": 1,
-        "score": 0.761908769607544
-      },
-      {
-        "text": "hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" : \"Bazz\" , \"description\" : \"Drop the bazz\" }, ) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_create_existing_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foo\" , \"title\" : \"The Foo ID Stealers\" , \"description\" : \"There goes my stealer\" , }, ) assert response . status_code == 409 assert response . json () == { \"detail\" : \"Item already exists\" } Whenever you need the client to pass information in the request and you don't know how to, you can search (Google) how to do it in httpx , or even how to do it with requests , as HTTPX's design is based on Requests' design. Then you just do the same in your tests. E.g.: To pass a path or query parameter, add it to the URL itself. To pass a JSON body, pass a Python object (e.g. a dict ) to the parameter json . If you need to send Form Data instead of JSON, use the data parameter instead. To pass headers , use a dict in the headers parameter. For cookies , a dict in the cookies parameter. For more information about how to pass data to the backend (using httpx or the TestClient ) check the HTTPX documentation . Note Note that the TestClient receives data that can be converted to JSON, not Pydantic models. If you have a Pydantic model in your test and you want to send its data to the application during testing, you can use the jsonable_encoder described in JSON Compatible Encoder .",
-        "start": 8956,
-        "end": 10473,
-        "start_token": 2766,
-        "end_token": 3202,
-        "source": "testing.html",
-        "chunk_id": "testing_9",
-        "section_path": "Testing > Testing: extended example > Extended testing file",
         "rank": 2,
-        "score": 0.7584279775619507
+        "score": 0.761908769607544
       },
       {
         "text": "Use the RequestValidationError body The RequestValidationError contains the body it received with invalid data. You could use it while developing your app to log the body and debug it, return it to the user, etc. Python 3.10+ from fastapi import FastAPI , Request from fastapi.encoders import jsonable_encoder from fastapi.exceptions import RequestValidationError from fastapi.responses import JSONResponse from pydantic import BaseModel app = FastAPI () @app . exception_handler ( RequestValidationError ) async def validation_exception_handler ( request : Request , exc : RequestValidationError ): return JSONResponse ( status_code = 422 , content = jsonable_encoder ({ \"detail\" : exc . errors (), \"body\" : exc . body }), ) class Item ( BaseModel ): title : str size : int @app . post ( \"/items/\" ) async def create_item ( item : Item ): return item Now try sending an invalid item like: { \"title\" : \"towel\" , \"size\" : \"XL\" } You will receive a response telling you that the data is invalid containing the received body: { \"detail\" : [ { \"loc\" : [ \"body\" , \"size\" ], \"msg\" : \"value is not a valid integer\" , \"type\" : \"type_error.integer\" } ], \"body\" : { \"title\" : \"towel\" , \"size\" : \"XL\" } } FastAPI's HTTPException vs Starlette's HTTPException FastAPI has its own HTTPException . And FastAPI 's HTTPException error class inherits from Starlette's HTTPException error class. The only difference is that FastAPI 's HTTPException accepts any JSON-able data for the detail field, while Starlette's HTTPException only accepts strings for it. So, you can keep raising FastAPI 's HTTPException as normally in your code. But when you register an exception handler, you should register it for Starlette's HTTPException .",
@@ -6816,28 +6816,28 @@
     "coverage_at_5": 1.0,
     "retrieved_chunks": [
       {
-        "text": "hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" : \"Bazz\" , \"description\" : \"Drop the bazz\" }, ) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_create_existing_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foo\" , \"title\" : \"The Foo ID Stealers\" , \"description\" : \"There goes my stealer\" , }, ) assert response . status_code == 409 assert response . json () == { \"detail\" : \"Item already exists\" } Whenever you need the client to pass information in the request and you don't know how to, you can search (Google) how to do it in httpx , or even how to do it with requests , as HTTPX's design is based on Requests' design. Then you just do the same in your tests. E.g.: To pass a path or query parameter, add it to the URL itself. To pass a JSON body, pass a Python object (e.g. a dict ) to the parameter json . If you need to send Form Data instead of JSON, use the data parameter instead. To pass headers , use a dict in the headers parameter. For cookies , a dict in the cookies parameter. For more information about how to pass data to the backend (using httpx or the TestClient ) check the HTTPX documentation . Note Note that the TestClient receives data that can be converted to JSON, not Pydantic models. If you have a Pydantic model in your test and you want to send its data to the application during testing, you can use the jsonable_encoder described in JSON Compatible Encoder .",
-        "start": 8956,
+        "text": ": \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" : \"Bazz\" , \"description\" : \"Drop the bazz\" }, ) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_create_existing_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foo\" , \"title\" : \"The Foo ID Stealers\" , \"description\" : \"There goes my stealer\" , }, ) assert response . status_code == 409 assert response . json () == { \"detail\" : \"Item already exists\" } Whenever you need the client to pass information in the request and you don't know how to, you can search (Google) how to do it in httpx , or even how to do it with requests , as HTTPX's design is based on Requests' design. Then you just do the same in your tests. E.g.: To pass a path or query parameter, add it to the URL itself. To pass a JSON body, pass a Python object (e.g. a dict ) to the parameter json . If you need to send Form Data instead of JSON, use the data parameter instead. To pass headers , use a dict in the headers parameter. For cookies , a dict in the cookies parameter. For more information about how to pass data to the backend (using httpx or the TestClient ) check the HTTPX documentation . Note Note that the TestClient receives data that can be converted to JSON, not Pydantic models. If you have a Pydantic model in your test and you want to send its data to the application during testing, you can use the jsonable_encoder described in JSON Compatible Encoder .",
+        "start": 8953,
         "end": 10473,
-        "start_token": 2766,
+        "start_token": 2764,
         "end_token": 3202,
         "source": "testing.html",
         "chunk_id": "testing_9",
         "section_path": "Testing > Testing: extended example > Extended testing file",
         "rank": 1,
-        "score": 0.7285881638526917
+        "score": 0.7356392741203308
       },
       {
-        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" :",
+        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title",
         "start": 5790,
-        "end": 7150,
+        "end": 7147,
         "start_token": 1693,
-        "end_token": 2159,
+        "end_token": 2157,
         "source": "testing.html",
         "chunk_id": "testing_6",
         "section_path": "Testing > Testing: extended example > Extended testing file",
         "rank": 2,
-        "score": 0.6994844079017639
+        "score": 0.6988704204559326
       },
       {
         "text": "Using TestClient Note To use TestClient , first install httpx . Add it to your project: $ uv add httpx Import TestClient . Create a TestClient by passing your FastAPI application to it. Create functions with a name that starts with test_ (this is a standard pytest convention). Use the TestClient object the same way as you do with httpx . Write simple assert statements with the standard Python expressions that you need to check (again, standard pytest ). Python 3.10+ from fastapi import FastAPI from fastapi.testclient import TestClient app = FastAPI () @app . get ( \"/\" ) async def read_main (): return { \"msg\" : \"Hello World\" } client = TestClient ( app ) def test_read_main (): response = client . get ( \"/\" ) assert response . status_code == 200 assert response . json () == { \"msg\" : \"Hello World\" } Tip Notice that the testing functions are normal def , not async def . And the calls to the client are also normal calls, not using await . This allows you to use pytest directly without complications. Technical Details You could also use from starlette.testclient import TestClient . FastAPI provides the same starlette.testclient as fastapi.testclient just as a convenience for you, the developer. But it comes directly from Starlette. Tip If you want to call async functions in your tests apart from sending requests to your FastAPI application (e.g. asynchronous database functions), have a look at the Async Tests in the advanced tutorial. Separating tests In a real application, you probably would have your tests in a different file. And your FastAPI application might also be composed of several files/modules, etc.",
@@ -6852,28 +6852,28 @@
         "score": 0.685348629951477
       },
       {
-        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"",
+        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\"",
         "start": 7627,
-        "end": 8956,
+        "end": 8952,
         "start_token": 2318,
-        "end_token": 2766,
+        "end_token": 2764,
         "source": "testing.html",
         "chunk_id": "testing_8",
         "section_path": "Testing > Testing: extended example > Extended testing file",
         "rank": 4,
-        "score": 0.6840440034866333
+        "score": 0.6835591793060303
       },
       {
-        "text": "\"Bazz\" , \"description\" : \"Drop the bazz\" }, ) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_create_existing_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foo\" , \"title\" : \"The Foo ID Stealers\" , \"description\" : \"There goes my stealer\" , }, ) assert response . status_code == 409 assert response . json () == { \"detail\" : \"Item already exists\" }",
-        "start": 7151,
+        "text": "\" : \"Bazz\" , \"description\" : \"Drop the bazz\" }, ) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_create_existing_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foo\" , \"title\" : \"The Foo ID Stealers\" , \"description\" : \"There goes my stealer\" , }, ) assert response . status_code == 409 assert response . json () == { \"detail\" : \"Item already exists\" }",
+        "start": 7147,
         "end": 7626,
-        "start_token": 2159,
+        "start_token": 2157,
         "end_token": 2318,
         "source": "testing.html",
         "chunk_id": "testing_7",
         "section_path": "Testing > Testing: extended example > Extended testing file",
         "rank": 5,
-        "score": 0.6718164682388306
+        "score": 0.6520906686782837
       }
     ]
   },
@@ -6900,16 +6900,16 @@
         "score": 0.7462549209594727
       },
       {
-        "text": "hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" : \"Bazz\" , \"description\" : \"Drop the bazz\" }, ) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_create_existing_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foo\" , \"title\" : \"The Foo ID Stealers\" , \"description\" : \"There goes my stealer\" , }, ) assert response . status_code == 409 assert response . json () == { \"detail\" : \"Item already exists\" } Whenever you need the client to pass information in the request and you don't know how to, you can search (Google) how to do it in httpx , or even how to do it with requests , as HTTPX's design is based on Requests' design. Then you just do the same in your tests. E.g.: To pass a path or query parameter, add it to the URL itself. To pass a JSON body, pass a Python object (e.g. a dict ) to the parameter json . If you need to send Form Data instead of JSON, use the data parameter instead. To pass headers , use a dict in the headers parameter. For cookies , a dict in the cookies parameter. For more information about how to pass data to the backend (using httpx or the TestClient ) check the HTTPX documentation . Note Note that the TestClient receives data that can be converted to JSON, not Pydantic models. If you have a Pydantic model in your test and you want to send its data to the application during testing, you can use the jsonable_encoder described in JSON Compatible Encoder .",
-        "start": 8956,
+        "text": ": \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" : \"Bazz\" , \"description\" : \"Drop the bazz\" }, ) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_create_existing_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foo\" , \"title\" : \"The Foo ID Stealers\" , \"description\" : \"There goes my stealer\" , }, ) assert response . status_code == 409 assert response . json () == { \"detail\" : \"Item already exists\" } Whenever you need the client to pass information in the request and you don't know how to, you can search (Google) how to do it in httpx , or even how to do it with requests , as HTTPX's design is based on Requests' design. Then you just do the same in your tests. E.g.: To pass a path or query parameter, add it to the URL itself. To pass a JSON body, pass a Python object (e.g. a dict ) to the parameter json . If you need to send Form Data instead of JSON, use the data parameter instead. To pass headers , use a dict in the headers parameter. For cookies , a dict in the cookies parameter. For more information about how to pass data to the backend (using httpx or the TestClient ) check the HTTPX documentation . Note Note that the TestClient receives data that can be converted to JSON, not Pydantic models. If you have a Pydantic model in your test and you want to send its data to the application during testing, you can use the jsonable_encoder described in JSON Compatible Encoder .",
+        "start": 8953,
         "end": 10473,
-        "start_token": 2766,
+        "start_token": 2764,
         "end_token": 3202,
         "source": "testing.html",
         "chunk_id": "testing_9",
         "section_path": "Testing > Testing: extended example > Extended testing file",
         "rank": 2,
-        "score": 0.7263983488082886
+        "score": 0.7311049103736877
       },
       {
         "text": "Pydantic All the data validation is performed under the hood by Pydantic , so you get all the benefits from it. And you know you are in good hands. You can use the same type declarations with str , float , bool and many other complex data types. Several of these are explored in the next chapters of the tutorial.",
@@ -7004,15 +7004,15 @@
         "score": 0.7651169300079346
       },
       {
-        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : dict = Depends ( common_parameters )): return commons @app . get ( \"/users/\" ) async def read_users ( commons : dict = Depends ( common_parameters )): return commons Although you use Depends in the parameters of your function the same way you use Body , Query , etc, Depends works a bit differently. You only give Depends a single parameter. This parameter must be something like a function. You don't call it directly (don't add the parenthesis at the end), you just pass it as a parameter to Depends() . And that function takes parameters in the same way that path operation functions do. Tip You'll see what other \"things\", apart from functions, can be used as dependencies in the next chapter.",
-        "start": 4739,
+        "text": "Python 3.10+ from typing import Annotated from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons @app . get ( \"/users/\" ) async def read_users ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons \ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : dict = Depends ( common_parameters )): return commons @app . get ( \"/users/\" ) async def read_users ( commons : dict = Depends ( common_parameters )): return commons Although you use Depends in the parameters of your function the same way you use Body , Query , etc, Depends works a bit differently. You only give Depends a single parameter. This parameter must be something like a function. You don't call it directly (don't add the parenthesis at the end), you just pass it as a parameter to Depends() . And that function takes parameters in the same way that path operation functions do. Tip You'll see what other \"things\", apart from functions, can be used as dependencies in the next chapter.",
+        "start": 4247,
         "end": 5806,
-        "start_token": 1289,
+        "start_token": 1133,
         "end_token": 1569,
         "source": "dependencies.html",
         "chunk_id": "dependencies_6",
         "rank": 5,
-        "score": 0.752368688583374
+        "score": 0.7568058371543884
       }
     ]
   },
@@ -7020,23 +7020,12 @@
     "strategy": "semantic",
     "question_id": "f002",
     "question": "When passing a function to Depends, should you invoke it yourself?",
-    "hit_at_1": 1,
-    "hit_at_3": 1,
+    "hit_at_1": 0,
+    "hit_at_3": 0,
     "hit_at_5": 1,
-    "reciprocal_rank": 1.0,
+    "reciprocal_rank": 0.2,
     "coverage_at_5": 1.0,
     "retrieved_chunks": [
-      {
-        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : dict = Depends ( common_parameters )): return commons @app . get ( \"/users/\" ) async def read_users ( commons : dict = Depends ( common_parameters )): return commons Although you use Depends in the parameters of your function the same way you use Body , Query , etc, Depends works a bit differently. You only give Depends a single parameter. This parameter must be something like a function. You don't call it directly (don't add the parenthesis at the end), you just pass it as a parameter to Depends() . And that function takes parameters in the same way that path operation functions do. Tip You'll see what other \"things\", apart from functions, can be used as dependencies in the next chapter.",
-        "start": 4739,
-        "end": 5806,
-        "start_token": 1289,
-        "end_token": 1569,
-        "source": "dependencies.html",
-        "chunk_id": "dependencies_6",
-        "rank": 1,
-        "score": 0.6952289938926697
-      },
       {
         "text": "First Steps Let's see a very simple example. It will be so simple that it is not very useful, for now. But this way we can focus on how the Dependency Injection system works. Create a dependency, or \"dependable\" Let's first focus on the dependency. It is just a function that can take all the same parameters that a path operation function can take:",
         "start": 860,
@@ -7045,7 +7034,7 @@
         "end_token": 263,
         "source": "dependencies.html",
         "chunk_id": "dependencies_1",
-        "rank": 2,
+        "rank": 1,
         "score": 0.6745067834854126
       },
       {
@@ -7056,7 +7045,7 @@
         "end_token": 2137,
         "source": "dependencies.html",
         "chunk_id": "dependencies_8",
-        "rank": 3,
+        "rank": 2,
         "score": 0.6725388765335083
       },
       {
@@ -7067,19 +7056,30 @@
         "end_token": 2409,
         "source": "security_first_steps.html",
         "chunk_id": "security_first_steps_10",
-        "rank": 4,
+        "rank": 3,
         "score": 0.6622779369354248
       },
       {
-        "text": "Simple usage If you look at it, path operation functions are declared to be used whenever a path and operation matches, and then FastAPI takes care of calling the function with the correct parameters, extracting the data from the request. Actually, all (or most) of the web frameworks work in this same way. You never call those functions directly. They are called by your framework (in this case, FastAPI ). With the Dependency Injection system, you can also tell FastAPI that your path operation function also \"depends\" on something else that should be executed before your path operation function , and FastAPI will take care of executing it and \"injecting\" the results. Other common terms for this same idea of \"dependency injection\" are: resources providers services injectables components FastAPI plug-ins Integrations and \"plug-ins\" can be built using the Dependency Injection system. But in fact, there is actually no need to create \"plug-ins\" , as by using dependencies it's possible to declare an infinite number of integrations and interactions that become available to your path operation functions . And dependencies can be created in a very simple and intuitive way that allows you to just import the Python packages you need, and integrate them with your API functions in a couple of lines of code, literally .",
-        "start": 8808,
-        "end": 10133,
-        "start_token": 2315,
-        "end_token": 2589,
+        "text": "Import Depends Python 3.10+ from typing import Annotated from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons @app . get ( \"/users/\" ) async def read_users ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons \ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : dict = Depends ( common_parameters )): return commons @app . get ( \"/users/\" ) async def read_users ( commons : dict = Depends ( common_parameters )): return commons Declare the dependency, in the \"dependant\" The same way you use Body , Query , etc. with your path operation function parameters, use Depends with a new parameter:",
+        "start": 3040,
+        "end": 4246,
+        "start_token": 777,
+        "end_token": 1133,
         "source": "dependencies.html",
-        "chunk_id": "dependencies_11",
+        "chunk_id": "dependencies_5",
+        "rank": 4,
+        "score": 0.6539217233657837
+      },
+      {
+        "text": "Python 3.10+ from typing import Annotated from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons @app . get ( \"/users/\" ) async def read_users ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons \ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : dict = Depends ( common_parameters )): return commons @app . get ( \"/users/\" ) async def read_users ( commons : dict = Depends ( common_parameters )): return commons Although you use Depends in the parameters of your function the same way you use Body , Query , etc, Depends works a bit differently. You only give Depends a single parameter. This parameter must be something like a function. You don't call it directly (don't add the parenthesis at the end), you just pass it as a parameter to Depends() . And that function takes parameters in the same way that path operation functions do. Tip You'll see what other \"things\", apart from functions, can be used as dependencies in the next chapter.",
+        "start": 4247,
+        "end": 5806,
+        "start_token": 1133,
+        "end_token": 1569,
+        "source": "dependencies.html",
+        "chunk_id": "dependencies_6",
         "rank": 5,
-        "score": 0.6518747806549072
+        "score": 0.6520799994468689
       }
     ]
   },
@@ -7172,15 +7172,15 @@
         "score": 0.7299012541770935
       },
       {
-        "text": "Import Depends Python 3.10+ from typing import Annotated from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons @app . get ( \"/users/\" ) async def read_users ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons \ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : dict = Depends ( common_parameters )): return commons @app . get ( \"/users/\" ) async def read_users ( commons : dict = Depends ( common_parameters )): return commons Declare the dependency, in the \"dependant\" The same way you use Body , Query , etc. with your path operation function parameters, use Depends with a new parameter: Python 3.10+ from typing import Annotated from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons @app . get ( \"/users/\" ) async def read_users ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons",
+        "text": "Import Depends Python 3.10+ from typing import Annotated from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons @app . get ( \"/users/\" ) async def read_users ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons \ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : dict = Depends ( common_parameters )): return commons @app . get ( \"/users/\" ) async def read_users ( commons : dict = Depends ( common_parameters )): return commons Declare the dependency, in the \"dependant\" The same way you use Body , Query , etc. with your path operation function parameters, use Depends with a new parameter:",
         "start": 3040,
-        "end": 4738,
+        "end": 4246,
         "start_token": 777,
-        "end_token": 1289,
+        "end_token": 1133,
         "source": "dependencies.html",
         "chunk_id": "dependencies_5",
         "rank": 2,
-        "score": 0.6827425956726074
+        "score": 0.6841815710067749
       },
       {
         "text": "Create main.py Copy the example in a file main.py : Python 3.10+ from typing import Annotated from fastapi import Depends , FastAPI from fastapi.security import OAuth2PasswordBearer app = FastAPI () oauth2_scheme = OAuth2PasswordBearer ( tokenUrl = \"token\" ) @app . get ( \"/items/\" ) async def read_items ( token : Annotated [ str , Depends ( oauth2_scheme )]): return { \"token\" : token } \ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi import Depends , FastAPI from fastapi.security import OAuth2PasswordBearer app = FastAPI () oauth2_scheme = OAuth2PasswordBearer ( tokenUrl = \"token\" ) @app . get ( \"/items/\" ) async def read_items ( token : str = Depends ( oauth2_scheme )): return { \"token\" : token }",
@@ -7194,15 +7194,15 @@
         "score": 0.6739263534545898
       },
       {
-        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : dict = Depends ( common_parameters )): return commons @app . get ( \"/users/\" ) async def read_users ( commons : dict = Depends ( common_parameters )): return commons Although you use Depends in the parameters of your function the same way you use Body , Query , etc, Depends works a bit differently. You only give Depends a single parameter. This parameter must be something like a function. You don't call it directly (don't add the parenthesis at the end), you just pass it as a parameter to Depends() . And that function takes parameters in the same way that path operation functions do. Tip You'll see what other \"things\", apart from functions, can be used as dependencies in the next chapter.",
-        "start": 4739,
+        "text": "Python 3.10+ from typing import Annotated from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons @app . get ( \"/users/\" ) async def read_users ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons \ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : dict = Depends ( common_parameters )): return commons @app . get ( \"/users/\" ) async def read_users ( commons : dict = Depends ( common_parameters )): return commons Although you use Depends in the parameters of your function the same way you use Body , Query , etc, Depends works a bit differently. You only give Depends a single parameter. This parameter must be something like a function. You don't call it directly (don't add the parenthesis at the end), you just pass it as a parameter to Depends() . And that function takes parameters in the same way that path operation functions do. Tip You'll see what other \"things\", apart from functions, can be used as dependencies in the next chapter.",
+        "start": 4247,
         "end": 5806,
-        "start_token": 1289,
+        "start_token": 1133,
         "end_token": 1569,
         "source": "dependencies.html",
         "chunk_id": "dependencies_6",
         "rank": 4,
-        "score": 0.6678085327148438
+        "score": 0.6664445400238037
       },
       {
         "text": "Python 3.10+ from typing import Annotated from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons @app . get ( \"/users/\" ) async def read_users ( commons : Annotated [ dict , Depends ( common_parameters )]): return commons \ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : dict = Depends ( common_parameters )): return commons @app . get ( \"/users/\" ) async def read_users ( commons : dict = Depends ( common_parameters )): return commons",
@@ -7272,15 +7272,15 @@
         "score": 0.7289394736289978
       },
       {
-        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi import Depends , FastAPI app = FastAPI () async def common_parameters ( q : str | None = None , skip : int = 0 , limit : int = 100 ): return { \"q\" : q , \"skip\" : skip , \"limit\" : limit } @app . get ( \"/items/\" ) async def read_items ( commons : dict = Depends ( common_parameters )): return commons @app . get ( \"/users/\" ) async def read_users ( commons : dict = Depends ( common_parameters )): return commons Although you use Depends in the parameters of your function the same way you use Body , Query , etc, Depends works a bit differently. You only give Depends a single parameter. This parameter must be something like a function. You don't call it directly (don't add the parenthesis at the end), you just pass it as a parameter to Depends() . And that function takes parameters in the same way that path operation functions do. Tip You'll see what other \"things\", apart from functions, can be used as dependencies in the next chapter.",
-        "start": 4739,
-        "end": 5806,
-        "start_token": 1289,
-        "end_token": 1569,
-        "source": "dependencies.html",
-        "chunk_id": "dependencies_6",
+        "text": "Order matters When creating path operations , you can find situations where you have a fixed path. Like /users/me , let's say that it's to get data about the current user. And then you can also have a path /users/{user_id} to get data about a specific user by some user ID. Because path operations are evaluated in order, you need to make sure that the path for /users/me is declared before the one for /users/{user_id} : Python 3.10+ from fastapi import FastAPI app = FastAPI () @app . get ( \"/users/me\" ) async def read_user_me (): return { \"user_id\" : \"the current user\" } @app . get ( \"/users/ {user_id} \" ) async def read_user ( user_id : str ): return { \"user_id\" : user_id } Otherwise, the path for /users/{user_id} would match also for /users/me , \"thinking\" that it's receiving a parameter user_id with a value of \"me\" . Similarly, you cannot redefine a path operation:",
+        "start": 3065,
+        "end": 3943,
+        "start_token": 825,
+        "end_token": 1085,
+        "source": "path_params.html",
+        "chunk_id": "path_params_6",
         "rank": 5,
-        "score": 0.7266871333122253
+        "score": 0.7242416143417358
       }
     ]
   },
@@ -9785,15 +9785,15 @@
         "score": 0.8055099248886108
       },
       {
-        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" :",
+        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title",
         "start": 5790,
-        "end": 7150,
+        "end": 7147,
         "start_token": 1693,
-        "end_token": 2159,
+        "end_token": 2157,
         "source": "testing.html",
         "chunk_id": "testing_5",
         "rank": 2,
-        "score": 0.7670695185661316
+        "score": 0.7674404382705688
       },
       {
         "text": "Separating tests In a real application, you probably would have your tests in a different file. And your FastAPI application might also be composed of several files/modules, etc. FastAPI app file Let's say you have a file structure as described in Bigger Applications : . \u251c\u2500\u2500 app \u2502\u00a0\u00a0 \u251c\u2500\u2500 __init__.py \u2502\u00a0\u00a0 \u2514\u2500\u2500 main.py In the file main.py you have your FastAPI app: Python 3.10+ from fastapi import FastAPI app = FastAPI () @app . get ( \"/\" ) async def read_main (): return { \"msg\" : \"Hello World\" } Testing file Then you could have a file test_main.py with your tests. It could live on the same Python package (the same directory with a __init__.py file): . \u251c\u2500\u2500 app \u2502\u00a0\u00a0 \u251c\u2500\u2500 __init__.py \u2502\u00a0\u00a0 \u251c\u2500\u2500 main.py \u2502\u00a0\u00a0 \u2514\u2500\u2500 test_main.py Because this file is in the same package, you can use relative imports to import the object app from the main module ( main.py ): Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_main (): response = client . get ( \"/\" ) assert response . status_code == 200 assert response . json () == { \"msg\" : \"Hello World\" }",
@@ -9852,15 +9852,15 @@
         "score": 0.800963282585144
       },
       {
-        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" :",
+        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title",
         "start": 5790,
-        "end": 7150,
+        "end": 7147,
         "start_token": 1693,
-        "end_token": 2159,
+        "end_token": 2157,
         "source": "testing.html",
         "chunk_id": "testing_5",
         "rank": 2,
-        "score": 0.7237421274185181
+        "score": 0.7239412069320679
       },
       {
         "text": "Run it After that, you just need to install pytest . Add it to your project: $ uv add pytest ---> 100% It will detect the files and tests automatically, execute them, and report the results back to you. Run the tests with: $ uv run pytest ================ test session starts ================ platform linux -- Python 3.6.9, pytest-5.3.5, py-1.8.1, pluggy-0.13.1 rootdir: /home/user/code/superawesome-cli/app plugins: forked-1.1.3, xdist-1.31.0, cov-2.8.1 collected 6 items ---> 100% test_main.py <span style=\"color: green; white-space: pre;\">......                            [100%]</span> <span style=\"color: green;\">================= 1 passed in 0.03s =================</span>",
@@ -9874,15 +9874,15 @@
         "score": 0.7113748788833618
       },
       {
-        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"",
+        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\"",
         "start": 7627,
-        "end": 8956,
+        "end": 8952,
         "start_token": 2318,
-        "end_token": 2766,
+        "end_token": 2764,
         "source": "testing.html",
         "chunk_id": "testing_7",
         "rank": 4,
-        "score": 0.6897528171539307
+        "score": 0.689677357673645
       },
       {
         "text": "Create main.py Copy the example in a file main.py : Python 3.10+ from typing import Annotated from fastapi import Depends , FastAPI from fastapi.security import OAuth2PasswordBearer app = FastAPI () oauth2_scheme = OAuth2PasswordBearer ( tokenUrl = \"token\" ) @app . get ( \"/items/\" ) async def read_items ( token : Annotated [ str , Depends ( oauth2_scheme )]): return { \"token\" : token } \ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi import Depends , FastAPI from fastapi.security import OAuth2PasswordBearer app = FastAPI () oauth2_scheme = OAuth2PasswordBearer ( tokenUrl = \"token\" ) @app . get ( \"/items/\" ) async def read_items ( token : str = Depends ( oauth2_scheme )): return { \"token\" : token }",
@@ -9930,15 +9930,15 @@
         "score": 0.6836127042770386
       },
       {
-        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" :",
+        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title",
         "start": 5790,
-        "end": 7150,
+        "end": 7147,
         "start_token": 1693,
-        "end_token": 2159,
+        "end_token": 2157,
         "source": "testing.html",
         "chunk_id": "testing_5",
         "rank": 3,
-        "score": 0.6725296378135681
+        "score": 0.6726807355880737
       },
       {
         "text": "Whenever you need the client to pass information in the request and you don't know how to, you can search (Google) how to do it in httpx , or even how to do it with requests , as HTTPX's design is based on Requests' design. Then you just do the same in your tests.",
@@ -9997,15 +9997,15 @@
         "score": 0.8117916584014893
       },
       {
-        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" :",
+        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title",
         "start": 5790,
-        "end": 7150,
+        "end": 7147,
         "start_token": 1693,
-        "end_token": 2159,
+        "end_token": 2157,
         "source": "testing.html",
         "chunk_id": "testing_5",
         "rank": 3,
-        "score": 0.7938991189002991
+        "score": 0.7947273254394531
       },
       {
         "text": "Testing Thanks to Starlette , testing FastAPI applications is easy and enjoyable. It is based on HTTPX , which in turn is designed based on Requests, so it's very familiar and intuitive. With it, you can use pytest directly with FastAPI . Using TestClient Note To use TestClient , first install httpx . Add it to your project: $ uv add httpx Import TestClient . Create a TestClient by passing your FastAPI application to it. Create functions with a name that starts with test_ (this is a standard pytest convention). Use the TestClient object the same way as you do with httpx . Write simple assert statements with the standard Python expressions that you need to check (again, standard pytest ). Python 3.10+ from fastapi import FastAPI from fastapi.testclient import TestClient app = FastAPI () @app . get ( \"/\" ) async def read_main (): return { \"msg\" : \"Hello World\" } client = TestClient ( app ) def test_read_main (): response = client . get ( \"/\" ) assert response . status_code == 200 assert response . json () == { \"msg\" : \"Hello World\" } Tip Notice that the testing functions are normal def , not async def . And the calls to the client are also normal calls, not using await . This allows you to use pytest directly without complications. Technical Details You could also use from starlette.testclient import TestClient . FastAPI provides the same starlette.testclient as fastapi.testclient just as a convenience for you, the developer. But it comes directly from Starlette. Tip If you want to call async functions in your tests apart from sending requests to your FastAPI application (e.g. asynchronous database functions), have a look at the Async Tests in the advanced tutorial.",
@@ -10142,6 +10142,17 @@
         "score": 0.7383884191513062
       },
       {
+        "text": ": \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" : \"Bazz\" , \"description\" : \"Drop the bazz\" }, ) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_create_existing_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foo\" , \"title\" : \"The Foo ID Stealers\" , \"description\" : \"There goes my stealer\" , }, ) assert response . status_code == 409 assert response . json () == { \"detail\" : \"Item already exists\" }",
+        "start": 8953,
+        "end": 9480,
+        "start_token": 2764,
+        "end_token": 2948,
+        "source": "testing.html",
+        "chunk_id": "testing_8",
+        "rank": 4,
+        "score": 0.7288295030593872
+      },
+      {
         "text": "They will be converted to their corresponding values (strings in this case) before returning them to the client: Python 3.10+ from enum import Enum from fastapi import FastAPI class ModelName ( str , Enum ): alexnet = \"alexnet\" resnet = \"resnet\" lenet = \"lenet\" app = FastAPI () @app . get ( \"/models/ {model_name} \" ) async def get_model ( model_name : ModelName ): if model_name is ModelName . alexnet : return { \"model_name\" : model_name , \"message\" : \"Deep Learning FTW!\" } if model_name . value == \"lenet\" : return { \"model_name\" : model_name , \"message\" : \"LeCNN all the images\" } return { \"model_name\" : model_name , \"message\" : \"Have some residuals\" } In your client you will get a JSON response like: { \"model_name\" : \"alexnet\" , \"message\" : \"Deep Learning FTW!\" } Path parameters containing paths Let's say you have a path operation with a path /files/{file_path} . But you need file_path itself to contain a path , like home/johndoe/myfile.txt . So, the URL for that file would be something like: /files/home/johndoe/myfile.txt .",
         "start": 7814,
         "end": 8854,
@@ -10149,19 +10160,8 @@
         "end_token": 2582,
         "source": "path_params.html",
         "chunk_id": "path_params_11",
-        "rank": 4,
-        "score": 0.7254934310913086
-      },
-      {
-        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" :",
-        "start": 5790,
-        "end": 7150,
-        "start_token": 1693,
-        "end_token": 2159,
-        "source": "testing.html",
-        "chunk_id": "testing_5",
         "rank": 5,
-        "score": 0.7252353429794312
+        "score": 0.7254934310913086
       }
     ]
   },
@@ -10198,37 +10198,37 @@
         "score": 0.720156192779541
       },
       {
-        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" :",
+        "text": "Extended testing file You could then update test_main.py with the extended tests: Python 3.10+ from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title",
         "start": 5790,
-        "end": 7150,
+        "end": 7147,
         "start_token": 1693,
-        "end_token": 2159,
+        "end_token": 2157,
         "source": "testing.html",
         "chunk_id": "testing_5",
         "rank": 3,
-        "score": 0.6994844079017639
+        "score": 0.6988704204559326
       },
       {
-        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"",
+        "text": "\ud83e\udd13 Other versions and variants Python 3.10+ - non-Annotated Tip Prefer to use the Annotated version if possible. from fastapi.testclient import TestClient from .main import app client = TestClient ( app ) def test_read_item (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 200 assert response . json () == { \"id\" : \"foo\" , \"title\" : \"Foo\" , \"description\" : \"There goes my hero\" , } def test_read_item_bad_token (): response = client . get ( \"/items/foo\" , headers = { \"X-Token\" : \"hailhydra\" }) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_read_nonexistent_item (): response = client . get ( \"/items/baz\" , headers = { \"X-Token\" : \"coneofsilence\" }) assert response . status_code == 404 assert response . json () == { \"detail\" : \"Item not found\" } def test_create_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" }, ) assert response . status_code == 200 assert response . json () == { \"id\" : \"foobar\" , \"title\" : \"Foo Bar\" , \"description\" : \"The Foo Barters\" , } def test_create_item_bad_token (): response = client . post ( \"/items/\" , headers = { \"X-Token\"",
         "start": 7627,
-        "end": 8956,
+        "end": 8952,
         "start_token": 2318,
-        "end_token": 2766,
+        "end_token": 2764,
         "source": "testing.html",
         "chunk_id": "testing_7",
         "rank": 4,
-        "score": 0.6840440034866333
+        "score": 0.6835591793060303
       },
       {
-        "text": "\"Bazz\" , \"description\" : \"Drop the bazz\" }, ) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_create_existing_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foo\" , \"title\" : \"The Foo ID Stealers\" , \"description\" : \"There goes my stealer\" , }, ) assert response . status_code == 409 assert response . json () == { \"detail\" : \"Item already exists\" }",
-        "start": 7151,
-        "end": 7626,
-        "start_token": 2159,
-        "end_token": 2318,
+        "text": ": \"hailhydra\" }, json = { \"id\" : \"bazz\" , \"title\" : \"Bazz\" , \"description\" : \"Drop the bazz\" }, ) assert response . status_code == 400 assert response . json () == { \"detail\" : \"Invalid X-Token header\" } def test_create_existing_item (): response = client . post ( \"/items/\" , headers = { \"X-Token\" : \"coneofsilence\" }, json = { \"id\" : \"foo\" , \"title\" : \"The Foo ID Stealers\" , \"description\" : \"There goes my stealer\" , }, ) assert response . status_code == 409 assert response . json () == { \"detail\" : \"Item already exists\" }",
+        "start": 8953,
+        "end": 9480,
+        "start_token": 2764,
+        "end_token": 2948,
         "source": "testing.html",
-        "chunk_id": "testing_6",
+        "chunk_id": "testing_8",
         "rank": 5,
-        "score": 0.6718164682388306
+        "score": 0.6681764125823975
       }
     ]
   },
