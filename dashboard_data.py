@@ -13,7 +13,8 @@ RESULTS = DATA / "results"
 
 STRATEGIES = ["fixed", "section", "semantic"]
 NAMES = {"fixed": "Fixed-size", "section": "Section-aware", "semantic": "Semantic"}
-COLORS = {"Fixed-size": "#94a3b8", "Section-aware": "#60a5fa", "Semantic": "#2dd4bf"}
+COLORS = {"Fixed-size": "#94a3b8", "Section-aware": "#60a5fa", "Semantic": "#ef4444"}
+LABELS = {"fixed": ":gray[Fixed-size]", "section": ":blue[Section-aware]", "semantic": ":red[Semantic]"}
 METRICS = {
     "hit_rate_at_1": "Hit Rate@1",
     "hit_rate_at_3": "Hit Rate@3",

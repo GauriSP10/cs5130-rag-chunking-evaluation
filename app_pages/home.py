@@ -1,11 +1,11 @@
 """Front page: the question, the animation, the three strategies and the headline numbers."""
 import streamlit as st
 
-from dashboard_data import NAMES, RESULTS, STRATEGIES, chunking_animation, read_json
+from dashboard_data import LABELS, NAMES, RESULTS, STRATEGIES, chunking_animation, read_json
 
 intro, picture = st.columns([3, 2], vertical_alignment="center")
 with intro:
-    st.title("Does the way we cut documents change what a model can find?")
+    st.title("Does the way we :red[cut] documents change what a model can find?")
     st.markdown("We split seven FastAPI tutorial pages three different ways, then check which way "
                 "brings back the right evidence for 50 questions.")
     st.markdown("**Where to next**")
@@ -14,7 +14,7 @@ with intro:
     st.page_link("app_pages/further.py", label="Check how solid the results are", icon=":material/science:")
 with picture:
     chunking_animation(height=240, key="home_animation")
-    st.caption("One page cut three ways: fixed-size (grey), section-aware (blue) and semantic (teal).")
+    st.caption("One page cut three ways: fixed-size (grey), section-aware (blue) and semantic (red).")
 
 st.subheader("The three strategies")
 IDEAS = {
@@ -24,7 +24,7 @@ IDEAS = {
 }
 for column, strategy in zip(st.columns(3), STRATEGIES):
     with column.container(border=True, height="stretch"):
-        st.markdown(f"**{NAMES[strategy]}**")
+        st.markdown(f"#### {LABELS[strategy]}")
         st.write(IDEAS[strategy][0])
         st.caption(IDEAS[strategy][1])
 
@@ -39,6 +39,3 @@ if all(s in summary for s in STRATEGIES):
             delta_color="off" if strategy == "fixed" else "normal",
             delta_arrow="off" if strategy == "fixed" else "auto", border=True,
         )
-    st.info("Section-aware and semantic chunking found the evidence more often than fixed-size. "
-            "With 50 questions, the gaps are not large enough to rule out chance.",
-            title="What we can and cannot say")

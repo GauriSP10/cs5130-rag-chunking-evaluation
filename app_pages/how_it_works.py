@@ -17,7 +17,7 @@ STEPS = [
 ]
 for number, (name, text) in enumerate(STEPS, 1):
     with st.container(border=True):
-        st.markdown(f"**{number}. {name}**  \n{text}")
+        st.markdown(f":red[**{number}. {name}**]  \n{text}")
 
 st.subheader("Where does each strategy cut?")
 chunking_animation(height=200, key="how_animation")

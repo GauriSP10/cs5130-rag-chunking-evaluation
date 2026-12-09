@@ -1,7 +1,7 @@
 """Live search: run one question through all three strategies side by side."""
 import streamlit as st
 
-from dashboard_data import NAMES, STRATEGIES, chunking_animation, show_passages
+from dashboard_data import LABELS, NAMES, STRATEGIES, chunking_animation, show_passages
 
 EXAMPLES = [
     "How do I declare an optional query parameter?",
@@ -54,6 +54,6 @@ except (ImportError, OSError) as error:
 
 for column, strategy in zip(st.columns(3), STRATEGIES):
     with column:
-        st.subheader(NAMES[strategy])
+        st.subheader(LABELS[strategy])
         show_passages(retrievers[strategy].search(question, k=3))
 st.caption("Similarity shows how close a chunk is to the question. It does not prove the answer is inside.")

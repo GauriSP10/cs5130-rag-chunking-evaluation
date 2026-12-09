@@ -1,7 +1,7 @@
 """Question-by-question comparison of what each strategy retrieved and answered."""
 import streamlit as st
 
-from dashboard_data import NAMES, STRATEGIES, load_experiment, show_passages
+from dashboard_data import LABELS, NAMES, STRATEGIES, load_experiment, show_passages
 
 st.title("Evidence explorer")
 st.markdown("Pick a question and compare the three strategies side by side.")
@@ -30,7 +30,7 @@ def shown(value):
 
 for column, strategy in zip(st.columns(3), STRATEGIES):
     with column:
-        st.subheader(NAMES[strategy])
+        st.subheader(LABELS[strategy])
         record = records.get((question_id, strategy))
         if record is None:
             st.info("No retrieval record.")
