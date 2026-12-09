@@ -5,3 +5,9 @@ transformers
 torch
 numpy
 pytest
+
+# Dashboard (needed for Streamlit Community Cloud)
+streamlit==1.68.0
+streamlit-lottie==0.0.5
+plotly==7.2.0
+pandas==2.3.3
