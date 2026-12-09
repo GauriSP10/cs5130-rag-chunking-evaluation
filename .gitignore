@@ -5,3 +5,8 @@ data/index/
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# Local dashboard environment
+.dashboard-venv/
+.DS_Store
+data/source_documents.txt
