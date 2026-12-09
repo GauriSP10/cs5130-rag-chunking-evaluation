@@ -24,7 +24,7 @@ st.subheader("Limitations")
 st.markdown(
     "- Seven pages from one documentation set, so results may not carry over elsewhere.\n"
     "- Chunk sizes differ between strategies (see the equal token budget analysis).\n"
-    "- Answer generation covers a small subset of questions, with AI-assisted scoring.\n"
+    "- Answer generation covers a small subset of questions.\n"
     "- Evidence is one annotated span; other passages may also support an answer.\n"
     "- The semantic threshold was not tuned."
 )

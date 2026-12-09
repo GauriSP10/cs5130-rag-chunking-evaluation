@@ -55,7 +55,7 @@ st.dataframe(outcomes.set_index("Strategy").style.format({
     "Strict accuracy": "{:.1%}", "Mean correctness": "{:.2f}", "Groundedness": "{:.1%}",
     "Abstention rate": "{:.1%}", "Mean latency (s)": "{:.1f}"}, na_rep="Pending"),
     width="stretch", alt="Answer quality for each strategy.")
-st.caption("Scores are AI-assisted and cover a small subset of questions, so one or two answers "
+st.caption("Scores cover a small subset of questions, so one or two answers "
            "can change the ranking. Unscored answers are not counted as zero.")
 
 left, right = st.columns(2)
