@@ -34,7 +34,9 @@ How do document chunking strategies affect retrieval quality and final-answer ac
 
 These findings are descriptive results from a bounded technical-documentation benchmark. In a paired bootstrap, every 95% interval for a gap between two strategies includes zero.
 
-**Live app:** https://ragchunkingeval.streamlit.app/
+**Live app (nothing to install):** https://ragchunkingeval.streamlit.app/
+
+<a href="https://ragchunkingeval.streamlit.app/"><img src="assets/app_qr.png" alt="QR code for the live app" width="160"></a>
 
 ## 2. System Architecture
 
@@ -516,7 +518,8 @@ cs5130-rag-chunking-evaluation/
 │   ├── test_chunking.py
 │   ├── test_evaluation.py
 │   ├── test_further_analysis.py
-│   └── test_pipeline.py
+│   ├── test_pipeline.py
+│   └── test_modules.py
 ├── .streamlit/
 │   └── config.toml
 ├── app_pages/                    # Dashboard pages
@@ -615,6 +618,10 @@ No external LLM API key is required.
 
 ## 12. Running the Project
 
+### Use the live app
+
+To explore the results without installing anything, open https://ragchunkingeval.streamlit.app/ or scan the QR code at the top of this page. To run the experiment yourself, use the commands below.
+
 ### One command
 
 ```bash
@@ -701,7 +708,7 @@ python -m pytest tests/ -v
 The current test suite passes:
 
 ```text
-42 passed
+57 passed
 ```
 
 The tests cover:
@@ -719,6 +726,7 @@ The tests cover:
 - Bootstrap intervals and token budget filling
 - Pipeline stage order, failure reporting and Ollama checks
 - Preprocessing, retrieval ranking and answer generation (model calls replaced)
+- The three chunkers, indexing, query embedding, retrieval evaluation, reconciliation and ingestion (model and web calls replaced)
 
 ### 12.7 Reproduce Retrieval Evaluation
 
