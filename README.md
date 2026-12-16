@@ -32,7 +32,9 @@ How do document chunking strategies affect retrieval quality and final-answer ac
 - Improved retrieval performance did not consistently translate into improved answer accuracy.
 - Generation failures occurred even when the complete annotated supporting evidence was retrieved.
 
-These findings are descriptive results from a bounded technical-documentation benchmark.
+These findings are descriptive results from a bounded technical-documentation benchmark. In a paired bootstrap, every 95% interval for a gap between two strategies includes zero.
+
+**Live app:** https://ragchunkingeval.streamlit.app/
 
 ## 2. System Architecture
 
@@ -508,15 +510,24 @@ cs5130-rag-chunking-evaluation/
 │   ├── run_evaluation.py
 │   ├── generation.py
 │   ├── run_generation.py
-│   └── reconcile_generation.py
+│   ├── reconcile_generation.py
+│   └── further_analysis.py
 ├── tests/
 │   ├── test_chunking.py
-│   └── test_evaluation.py
+│   ├── test_evaluation.py
+│   ├── test_further_analysis.py
+│   └── test_pipeline.py
 ├── .streamlit/
 │   └── config.toml
+├── app_pages/                    # Dashboard pages
+├── assets/
+├── run_pipeline.py               # One-command end-to-end run
 ├── dashboard.py
+├── dashboard_data.py
 ├── requirements.txt
 ├── requirements-macos.txt
+├── requirements-lock.txt
+├── requirements-dashboard.txt
 ├── .gitignore
 └── README.md
 ```
@@ -566,7 +577,7 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-For Intel-based macOS systems, a pinned environment is also provided:
+For the exact versions last used to run the pipeline and tests (Python 3.12), install `requirements-lock.txt` instead. For Intel-based macOS systems, a pinned environment is also provided:
 
 ```bash
 python -m pip install -r requirements-macos.txt
@@ -603,6 +614,19 @@ http://localhost:11434/api/generate
 No external LLM API key is required.
 
 ## 12. Running the Project
+
+### One command
+
+```bash
+python run_pipeline.py
+```
+
+This rebuilds everything from the stored HTML snapshots: preprocessing, all three chunkers, a check that every gold evidence span still matches its page, the indexes, retrieval evaluation and the further analysis. It stops at the first failing stage and says which one.
+
+- `python run_pipeline.py --generate` also generates answers. It first checks that Ollama is running and the model is installed, and it keeps answers that already exist.
+- `python run_pipeline.py --download` fetches the pages again first. If the live pages have changed, the gold span check stops the run; restore the snapshots with `git restore data/raw data/processed`.
+
+The sections below run the same steps one at a time.
 
 ### 12.1 View Existing Experimental Results
 
@@ -674,10 +698,10 @@ python -m src.retrieval "How do I declare an optional query parameter?"
 python -m pytest tests/ -v
 ```
 
-The corrected implementation passed:
+The current test suite passes:
 
 ```text
-29 passed
+42 passed
 ```
 
 The tests cover:
@@ -692,6 +716,9 @@ The tests cover:
 - Reciprocal rank calculations
 - Evidence coverage calculations
 - Invalid and empty evidence cases
+- Bootstrap intervals and token budget filling
+- Pipeline stage order, failure reporting and Ollama checks
+- Preprocessing, retrieval ranking and answer generation (model calls replaced)
 
 ### 12.7 Reproduce Retrieval Evaluation
 
@@ -852,9 +879,9 @@ Questions outside the generation subset display retrieval results without genera
 - The generation subset contains 14 questions per strategy.
 - Single-span annotations may omit alternative valid supporting passages.
 - The three chunking configurations differ in token size and overlap, so boundary selection is not the only experimental variable.
-- Fixed top-5 retrieval does not guarantee equivalent context-token budgets across strategies.
+- Fixed top-5 retrieval gives each strategy a different amount of text. The equal token budget check in the further analysis addresses only this, not the difference in chunk sizes.
 - Canonical text extraction flattens some code formatting.
-- Semantic threshold optimization was not completed.
+- Chunk size, overlap, and the semantic threshold were not tuned, and no development split was built.
 - AI-assisted scoring involves subjective judgments.
 - Recorded latency is not an independently controlled V2 timing benchmark.
 
@@ -879,7 +906,7 @@ Generated answers should be independently verified before use in consequential a
 - Expand the corpus to additional technical and nontechnical domains.
 - Increase the number of evaluation questions.
 - Annotate multiple valid supporting evidence spans per question.
-- Compare strategies under equivalent context-token budgets.
+- Compare strategies at matched chunk sizes.
 - Tune semantic chunking thresholds using a separate development dataset.
 - Preserve code formatting during document preprocessing.
 - Perform independent human annotation and inter-rater agreement analysis.
@@ -900,6 +927,8 @@ Generated answers should be independently verified before use in consequential a
 - Embedding token-limit correction and validation
 - Alternative chunk dataset generation
 - Implementation documentation
+- Bootstrap and equal token budget analysis
+- Dashboard redesign and deployment
 
 ### Jackline Munene
 

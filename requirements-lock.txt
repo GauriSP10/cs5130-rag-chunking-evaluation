@@ -1,0 +1,13 @@
+# Exact versions the pipeline and tests were last run with (Windows 11, Python 3.12).
+# Use requirements.txt for an unpinned install.
+requests==2.34.2
+beautifulsoup4==4.15.0
+sentence-transformers==6.3.0
+transformers==5.23.0
+torch==2.15.0
+numpy==2.5.5
+pytest==9.2.0
+streamlit==1.68.0
+streamlit-lottie==0.0.5
+plotly==7.2.0
+pandas==2.3.3
