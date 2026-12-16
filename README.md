@@ -444,7 +444,7 @@ The implementation was subsequently corrected to reserve sufficient space for sp
 
 All 256 V2 chunks satisfy the 512-token input limit.
 
-The updated implementation passed all 29 unit tests.
+The updated implementation passed all 29 unit tests that existed at that time.
 
 ### Prompt-based Answer Reuse
 
